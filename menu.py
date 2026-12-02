@@ -1,0 +1,170 @@
+"""Build a short Purdue dining summary for Carson's usual stations.
+
+Writes lunch.txt, dinner.txt and today.txt (the meal that's next/current),
+and keeps history.json so dishes not seen recently can be flagged as new.
+Standard library only, so the GitHub Action needs no installs.
+"""
+
+import json
+import re
+import sys
+import unicodedata
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+API = "https://api.hfs.purdue.edu/menus/v2/locations/{loc}/{date}"
+TZ = ZoneInfo("America/Indianapolis")
+ROOT = Path(__file__).parent
+HISTORY = ROOT / "history.json"
+NEW_WINDOW_DAYS = 14
+MAX_PER_STATION = 2  # first items at a station are usually the mains
+
+# Hall -> stations to report (None = every station)
+HALLS = {
+    "Earhart": ["Granite Grill", "Heartland Classics"],
+    "Ford": ["BoilerQ", "Potato Potato"],
+    "Hillenbrand": ["Clickbait", "Power Up", "Firewall"],
+    "Wiley": ["La Fonda", "Classic Flavors"],
+    "Windsor": ["Regent Grill"],
+    "1bowl at Meredith Hall": None,
+}
+SHORT_NAME = {"1bowl at Meredith Hall": "1bowl"}
+
+# Words that mark condiments, toppings and filler rather than a dish
+SKIP_WORDS = [
+    "sauce", "dressing", "dip", "bun", "butter", "margarine", "topper",
+    "ranch", "tortilla", "cracker", "bacon bits", "shredded", "grated",
+    "pickle slices", "sliced onions", "crushed red pepper", "baby carrots",
+    "celery", "chutney", "salsa", "gravy", "glaze", "brown sugar", "syrup",
+    "mayonnaise", "mayo", "cilantro", "roasted red peppers", "guacamole",
+    "station", "ketchup", "mustard", "aioli", "chips", "salads and wraps",
+    "applesauce", "peppers and onions",
+]
+PLAIN_SIDES = {"long grain rice", "jasmine rice", "basmati rice", "white rice",
+               "brown rice", "steamed rice"}
+
+
+def norm(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s)
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def is_dish(name: str) -> bool:
+    low = name.lower().strip()
+    if low in PLAIN_SIDES:
+        return False
+    return not any(w in low for w in SKIP_WORDS)
+
+
+def fetch(loc: str, date: str):
+    url = API.format(loc=urllib.parse.quote(loc), date=date)
+    req = urllib.request.Request(url, headers={"Accept": "application/json",
+                                               "User-Agent": "purdue-dining-summary"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
+def find_meal(data, meal: str):
+    meals = {m.get("Name", "").lower(): m for m in (data or {}).get("Meals") or []}
+    if meal == "lunch":
+        return meals.get("lunch") or meals.get("late lunch")
+    return meals.get("dinner")
+
+
+def dishes_for(data, meal: str, stations):
+    m = find_meal(data, meal)
+    if not m or not m.get("Stations"):
+        return None
+    wanted = None if stations is None else {norm(s) for s in stations}
+    out, shown = [], []
+    for st in m["Stations"]:
+        if wanted is not None and norm(st.get("Name", "")) not in wanted:
+            continue
+        count = 0
+        for it in st.get("Items") or []:
+            name = (it.get("Name") or "").strip()
+            if name and is_dish(name) and name not in out:
+                out.append(name)
+                if count < MAX_PER_STATION:
+                    shown.append(name)
+                count += 1
+    return out, shown
+
+
+def load_history():
+    try:
+        return json.loads(HISTORY.read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
+def build(meal: str, menus: dict, today, history: dict):
+    """Return (text, dishes_seen) for one meal."""
+    label = "Lunch" if meal == "lunch" else "Dinner"
+    lines = [f"{label} today, {today:%a %b} {today.day}:"]
+    seen, new = [], []
+    cutoff = (today - timedelta(days=NEW_WINDOW_DAYS)).isoformat()
+    for hall, stations in HALLS.items():
+        short = SHORT_NAME.get(hall, hall)
+        data = menus.get(hall)
+        res = None if data is None else dishes_for(data, meal, stations)
+        if res is None:
+            lines.append(f"{short}: closed or no menu")
+            continue
+        dishes, shown = res
+        if not dishes:
+            lines.append(f"{short}: nothing at your stations")
+            continue
+        lines.append(f"{short}: " + ", ".join(shown))
+        started = history.get("_started", today.isoformat())
+        for d in dishes:
+            seen.append(d)
+            rec = history.get("dishes", {}).get(d) or {}
+            # date this dish was last served before today
+            prior = rec.get("prev") if rec.get("last") == today.isoformat() else rec.get("last")
+            if started < today.isoformat() and (prior is None or prior < cutoff):
+                new.append(f"{d} at {short}")
+    if new:
+        lines.append("New: " + "; ".join(new[:3]))
+    return "\n".join(lines) + "\n", seen
+
+
+def main():
+    now = datetime.now(TZ)
+    today = now.date()
+    date = today.isoformat()
+    menus = {}
+    for hall in HALLS:
+        try:
+            menus[hall] = fetch(hall, date)
+        except Exception as e:  # one hall failing shouldn't sink the rest
+            print(f"warn: {hall}: {e}", file=sys.stderr)
+            menus[hall] = None
+
+    history = load_history()
+    texts, all_seen = {}, []
+    for meal in ("lunch", "dinner"):
+        texts[meal], seen = build(meal, menus, today, history)
+        all_seen += seen
+        (ROOT / f"{meal}.txt").write_text(texts[meal])
+
+    current = "lunch" if now.hour < 14 else "dinner"
+    (ROOT / "today.txt").write_text(texts[current])
+
+    history.setdefault("_started", date)
+    dishes = history.setdefault("dishes", {})
+    for d in all_seen:
+        rec = dishes.setdefault(d, {})
+        if rec.get("last") != date:
+            rec["prev"], rec["last"] = rec.get("last"), date
+    history["dishes"] = dict(sorted(dishes.items()))
+    HISTORY.write_text(json.dumps(history, indent=1) + "\n")
+    print(texts[current])
+
+
+if __name__ == "__main__":
+    main()
