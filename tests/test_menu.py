@@ -49,7 +49,8 @@ assert "Hillenbrand: Spaghetti, Meatballs with Marinara, Kristina's Sweet Heat C
 assert "1bowl: Chicken Empanada Bowl\n" in out1
 assert "Earhart: closed or no menu" in out1
 assert "New:" not in out1                      # first run never flags new
-lunch = (tmp / "lunch.txt").read_text()
+lunch = (tmp / "lunch-today.txt").read_text()
+assert (tmp / "dinner-tomorrow.txt").read_text().startswith("Dinner tomorrow, Thu Dec 3:")
 assert "Hillenbrand: Grilled Cheese" in lunch and "Bacon" not in lunch   # Late Lunch fallback
 
 # next day: add a never-seen dish -> flagged new, in both morning and evening runs

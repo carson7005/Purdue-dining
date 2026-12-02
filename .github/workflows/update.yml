@@ -23,6 +23,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898741+github-actions[bot]@users.noreply.github.com"
-          git add today.txt lunch.txt dinner.txt history.json
+          git add -A .
           git diff --cached --quiet || git commit -m "Menu update $(TZ=America/Indiana/Indianapolis date +'%Y-%m-%d %H:%M')"
           git push

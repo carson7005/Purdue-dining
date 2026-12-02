@@ -1,6 +1,7 @@
 """Build a short Purdue dining summary for Carson's usual stations.
 
-Writes lunch.txt, dinner.txt and today.txt (the meal that's next/current),
+Writes lunch-today.txt, dinner-today.txt, lunch-tomorrow.txt, dinner-tomorrow.txt
+and today.txt (the current meal),
 and keeps history.json so dishes not seen recently can be flagged as new.
 Standard library only, so the GitHub Action needs no installs.
 """
@@ -102,10 +103,10 @@ def load_history():
         return {}
 
 
-def build(meal: str, menus: dict, today, history: dict):
-    """Return (text, dishes_seen) for one meal."""
+def build(meal: str, menus: dict, today, history: dict, when: str = "today"):
+    """Return (text, dishes_seen) for one meal on the date `today`."""
     label = "Lunch" if meal == "lunch" else "Dinner"
-    lines = [f"{label} today, {today:%a %b} {today.day}:"]
+    lines = [f"{label} {when}, {today:%a %b} {today.day}:"]
     seen, new = [], []
     cutoff = (today - timedelta(days=NEW_WINDOW_DAYS)).isoformat()
     for hall, stations in HALLS.items():
@@ -133,37 +134,45 @@ def build(meal: str, menus: dict, today, history: dict):
     return "\n".join(lines) + "\n", seen
 
 
-def main():
-    now = datetime.now(TZ)
-    today = now.date()
-    date = today.isoformat()
+def fetch_all(date: str):
     menus = {}
     for hall in HALLS:
         try:
             menus[hall] = fetch(hall, date)
         except Exception as e:  # one hall failing shouldn't sink the rest
-            print(f"warn: {hall}: {e}", file=sys.stderr)
+            print(f"warn: {hall} {date}: {e}", file=sys.stderr)
             menus[hall] = None
+    return menus
 
+
+def main():
+    now = datetime.now(TZ)
+    today = now.date()
     history = load_history()
-    texts, all_seen = {}, []
-    for meal in ("lunch", "dinner"):
-        texts[meal], seen = build(meal, menus, today, history)
-        all_seen += seen
-        (ROOT / f"{meal}.txt").write_text(texts[meal])
+    texts, today_seen = {}, []
+    for when, day in (("today", today), ("tomorrow", today + timedelta(days=1))):
+        menus = fetch_all(day.isoformat())
+        for meal in ("lunch", "dinner"):
+            text, seen = build(meal, menus, day, history, when)
+            texts[f"{meal}-{when}"] = text
+            (ROOT / f"{meal}-{when}.txt").write_text(text)
+            if when == "today":
+                today_seen += seen
 
+    # today.txt kept for the original shortcut: lunch before 2 PM, dinner after
     current = "lunch" if now.hour < 14 else "dinner"
-    (ROOT / "today.txt").write_text(texts[current])
+    (ROOT / "today.txt").write_text(texts[f"{current}-today"])
 
+    date = today.isoformat()
     history.setdefault("_started", date)
     dishes = history.setdefault("dishes", {})
-    for d in all_seen:
+    for d in today_seen:
         rec = dishes.setdefault(d, {})
         if rec.get("last") != date:
             rec["prev"], rec["last"] = rec.get("last"), date
     history["dishes"] = dict(sorted(dishes.items()))
     HISTORY.write_text(json.dumps(history, indent=1) + "\n")
-    print(texts[current])
+    print("".join(texts.values()))
 
 
 if __name__ == "__main__":
