@@ -65,7 +65,8 @@ def norm(s: str) -> str:
     return re.sub(r"[^a-z0-9]", "", s.lower())
 
 
-HARD_SKIP = ["sauce", "dressing", "dip", "topping", "topper", "gravy", "glaze"]
+HARD_SKIP = ["sauce", "dressing", "dip", "topping", "topper", "gravy", "glaze", " bun",
+             "peppers and onions", "bread roll", "chips"]
 
 
 def is_main(name: str) -> bool:
