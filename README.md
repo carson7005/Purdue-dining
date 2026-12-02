@@ -10,7 +10,7 @@ To change which stations it reports, edit `HALLS` in `menu.py`. To run it on dem
 
 ## Siri shortcut
 
-1. **Get Contents of URL:** `https://raw.githubusercontent.com/carson7005/purdue-dining/main/today.txt`
+1. **Get Contents of URL:** `https://raw.githubusercontent.com/carson7005/Purdue-dining/main/today.txt`
 2. **Speak Text** (or **Show Result**) with the contents
 
 Data comes from `api.hfs.purdue.edu/menus/v2`.
