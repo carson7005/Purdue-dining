@@ -16,7 +16,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 API = "https://api.hfs.purdue.edu/menus/v2/locations/{loc}/{date}"
-TZ = ZoneInfo("America/Indianapolis")
+TZ = ZoneInfo("America/Indiana/Indianapolis")
 ROOT = Path(__file__).parent
 HISTORY = ROOT / "history.json"
 NEW_WINDOW_DAYS = 14
