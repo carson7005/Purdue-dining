@@ -65,11 +65,20 @@ def norm(s: str) -> str:
     return re.sub(r"[^a-z0-9]", "", s.lower())
 
 
+HARD_SKIP = ["sauce", "dressing", "dip", "topping", "topper", "gravy", "glaze"]
+
+
+def is_main(name: str) -> bool:
+    low = name.lower()
+    return any(w in low for w in MAIN_WORDS)
+
+
 def is_dish(name: str) -> bool:
     low = name.lower().strip()
-    if low in PLAIN_SIDES:
+    if low in PLAIN_SIDES or any(w in low for w in HARD_SKIP):
         return False
-    return not any(w in low for w in SKIP_WORDS)
+    # a main-dish word beats softer filters ("Cowboy Butter Grilled Chicken")
+    return is_main(low) or not any(w in low for w in SKIP_WORDS)
 
 
 def fetch(loc: str, date: str):
@@ -98,7 +107,7 @@ def dishes_for(data, meal: str, stations):
             continue
         names = [(it.get("Name") or "").strip() for it in st.get("Items") or []]
         names = [n for n in names if n and is_dish(n) and n not in out]
-        names.sort(key=lambda n: not any(w in n.lower() for w in MAIN_WORDS))
+        names.sort(key=lambda n: not is_main(n))
         out += names
         shown += names[:MAX_PER_STATION]
     return out, shown

@@ -59,4 +59,6 @@ run(date(2026, 12, 3), 10)
 out3 = run(date(2026, 12, 3), 17)
 assert "New: Pot Roast at Ford" in out3, out3
 assert "Hamburger at" not in out3            # seen yesterday -> not new
+assert menu.is_dish("Cowboy Butter Grilled Chicken") and not menu.is_dish("Garlic Butter")
+assert not menu.is_dish("Sausage & Queso Dip") and not menu.is_dish("Hot Sandwich Toppings")
 print(out1); print(out3); print("ALL TESTS PASSED")
