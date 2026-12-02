@@ -42,7 +42,18 @@ SKIP_WORDS = [
     "celery", "chutney", "salsa", "gravy", "glaze", "brown sugar", "syrup",
     "mayonnaise", "mayo", "cilantro", "roasted red peppers", "guacamole",
     "station", "ketchup", "mustard", "aioli", "chips", "salads and wraps",
-    "applesauce", "peppers and onions",
+    "applesauce", "peppers and onions", "topping", "jelly", "bread roll",
+    "dinner roll", "yeasty roll",
+]
+# Words that suggest a main dish; these are listed before sides at a station
+MAIN_WORDS = [
+    "chicken", "beef", "pork", "steak", "burger", "fish", "salmon", "shrimp",
+    "turkey", "ham", "sausage", "kielbasa", "brat", "hot dog", "tofu", "pasta",
+    "pizza", "macaroni", "curry", "taco", "fajita", "burrito", "empanada",
+    "wing", "rib", "risotto", "tortellini", "rigatoni", "spaghetti", "meatball",
+    "sandwich", "cheesesteak", "bowl", "stew", "pierogi", "lasagna", "birria",
+    "masala", "paneer", "grilled cheese", "noodle", "jollof", "piccata",
+    "chorichicken", "stromboli", "shells", "enchilada", "quesadilla",
 ]
 PLAIN_SIDES = {"long grain rice", "jasmine rice", "basmati rice", "white rice",
                "brown rice", "steamed rice"}
@@ -85,14 +96,11 @@ def dishes_for(data, meal: str, stations):
     for st in m["Stations"]:
         if wanted is not None and norm(st.get("Name", "")) not in wanted:
             continue
-        count = 0
-        for it in st.get("Items") or []:
-            name = (it.get("Name") or "").strip()
-            if name and is_dish(name) and name not in out:
-                out.append(name)
-                if count < MAX_PER_STATION:
-                    shown.append(name)
-                count += 1
+        names = [(it.get("Name") or "").strip() for it in st.get("Items") or []]
+        names = [n for n in names if n and is_dish(n) and n not in out]
+        names.sort(key=lambda n: not any(w in n.lower() for w in MAIN_WORDS))
+        out += names
+        shown += names[:MAX_PER_STATION]
     return out, shown
 
 
@@ -103,7 +111,7 @@ def load_history():
         return {}
 
 
-def build(meal: str, menus: dict, today, history: dict, when: str = "today"):
+def build(meal: str, menus: dict, today, history: dict, when: str = "today", real_today=None):
     """Return (text, dishes_seen) for one meal on the date `today`."""
     label = "Lunch" if meal == "lunch" else "Dinner"
     lines = [f"{label} {when}, {today:%a %b} {today.day}:"]
@@ -121,13 +129,14 @@ def build(meal: str, menus: dict, today, history: dict, when: str = "today"):
             lines.append(f"{short}: nothing at your stations")
             continue
         lines.append(f"{short}: " + ", ".join(shown))
-        started = history.get("_started", today.isoformat())
+        # only flag "new" once there's at least a day of history before today
+        started = history.get("_started", (real_today or today).isoformat())
         for d in dishes:
             seen.append(d)
             rec = history.get("dishes", {}).get(d) or {}
             # date this dish was last served before today
             prior = rec.get("prev") if rec.get("last") == today.isoformat() else rec.get("last")
-            if started < today.isoformat() and (prior is None or prior < cutoff):
+            if started < (real_today or today).isoformat() and (prior is None or prior < cutoff):
                 new.append(f"{d} at {short}")
     if new:
         lines.append("New: " + "; ".join(new[:3]))
@@ -153,7 +162,7 @@ def main():
     for when, day in (("today", today), ("tomorrow", today + timedelta(days=1))):
         menus = fetch_all(day.isoformat())
         for meal in ("lunch", "dinner"):
-            text, seen = build(meal, menus, day, history, when)
+            text, seen = build(meal, menus, day, history, when, today)
             texts[f"{meal}-{when}"] = text
             (ROOT / f"{meal}-{when}.txt").write_text(text)
             if when == "today":
