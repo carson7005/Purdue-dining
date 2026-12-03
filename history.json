@@ -1,6 +1,26 @@
 {
  "_started": "2026-12-02",
  "dishes": {
+  "African Black-Eyed Peas & Greens": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "African Curried Corn Kenya": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "African Jollof Rice with Chicken": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "BBQ Chicken Breast": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Baked Beans": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
   "Barbecue Pork Loin": {
    "prev": null,
    "last": "2026-12-02"
@@ -21,6 +41,14 @@
    "prev": null,
    "last": "2026-12-02"
   },
+  "Bratwurst": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Breaded Onion Rings": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
   "Broccoli Cauliflower Mix": {
    "prev": null,
    "last": "2026-12-02"
@@ -30,24 +58,60 @@
    "last": "2026-12-02"
   },
   "California Vegetables": {
+   "prev": "2026-12-02",
+   "last": "2026-12-03"
+  },
+  "Caramelized Onions": {
    "prev": null,
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "Cheese Enchilada Bowl": {
    "prev": null,
    "last": "2026-12-02"
   },
+  "Cheese Tortellini": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Chicken Alfredo Bowl": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
   "Chicken Empanada Bowl": {
    "prev": null,
    "last": "2026-12-02"
+  },
+  "Chicken Fajitas": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Chicken Piccata": {
+   "prev": null,
+   "last": "2026-12-03"
   },
   "Chicken Tikka Masala": {
    "prev": null,
    "last": "2026-12-02"
   },
+  "Chicken for Noodle & Rice Bowls": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
   "Chili Verde Chicken Empanada": {
    "prev": null,
    "last": "2026-12-02"
+  },
+  "Chorichicken": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Cindy Lu's Herb Potatoes": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Cowboy Butter Grilled Chicken": {
+   "prev": null,
+   "last": "2026-12-03"
   },
   "Crinkle Cut Fries": {
    "prev": null,
@@ -60,6 +124,10 @@
   "Curry Mayonnaise": {
    "prev": null,
    "last": "2026-12-02"
+  },
+  "Diced Onion": {
+   "prev": null,
+   "last": "2026-12-03"
   },
   "Fajita Peppers and Onions": {
    "prev": null,
@@ -89,6 +157,10 @@
    "prev": null,
    "last": "2026-12-02"
   },
+  "Garlic Knot Rolls": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
   "Garlic Roasted Green Beans": {
    "prev": null,
    "last": "2026-12-02"
@@ -105,21 +177,49 @@
    "prev": null,
    "last": "2026-12-02"
   },
-  "Hamburger": {
+  "Grilled Pierogies": {
    "prev": null,
-   "last": "2026-12-02"
+   "last": "2026-12-03"
+  },
+  "Hamburger": {
+   "prev": "2026-12-02",
+   "last": "2026-12-03"
   },
   "Hamburger Bun": {
    "prev": null,
    "last": "2026-12-02"
   },
+  "Israeli Couscous": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Kevin's Macaroni & Cheese": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
   "Kristina's Sweet Heat Chicken Wings": {
    "prev": null,
    "last": "2026-12-02"
   },
+  "Lime Wedges": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Little Nero's Cheese Pizza": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
   "Loaded Mashed Potatoes": {
    "prev": null,
    "last": "2026-12-02"
+  },
+  "Marlow's Esquite Corn": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Matchstick Carrots": {
+   "prev": null,
+   "last": "2026-12-03"
   },
   "Meatballs with Marinara": {
    "prev": null,
@@ -129,13 +229,33 @@
    "prev": null,
    "last": "2026-12-02"
   },
+  "Mushroom and Asparagus Risotto": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
   "Paneer Curry": {
    "prev": null,
    "last": "2026-12-02"
   },
+  "Peanuts": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Peas": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
   "Philly Cheesesteak Bar": {
    "prev": null,
    "last": "2026-12-02"
+  },
+  "Pickled Cucumbers": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Polish Kielbasa Sausage": {
+   "prev": null,
+   "last": "2026-12-03"
   },
   "Pork Potstickers": {
    "prev": null,
@@ -145,13 +265,29 @@
    "prev": null,
    "last": "2026-12-02"
   },
-  "Roasted Broccoli": {
+  "Rigatoni": {
    "prev": null,
-   "last": "2026-12-02"
+   "last": "2026-12-03"
+  },
+  "Roasted Beast Carved Ham": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Roasted Broccoli": {
+   "prev": "2026-12-02",
+   "last": "2026-12-03"
+  },
+  "Roasted Broccolini": {
+   "prev": null,
+   "last": "2026-12-03"
   },
   "Roasted Brussels Sprouts": {
    "prev": null,
    "last": "2026-12-02"
+  },
+  "Roasted Corn": {
+   "prev": null,
+   "last": "2026-12-03"
   },
   "Roasted Grape Tomatoes": {
    "prev": null,
@@ -162,16 +298,56 @@
    "last": "2026-12-02"
   },
   "Rudy's Spanish Rice": {
-   "prev": null,
-   "last": "2026-12-02"
+   "prev": "2026-12-02",
+   "last": "2026-12-03"
   },
   "Salad Mexican (Ensalada)": {
    "prev": null,
    "last": "2026-12-02"
   },
+  "Santa Fe Corn": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Sauerkraut with Caraway Seed": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Sauteed Cabbage": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Sauteed Mushrooms": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Smash Burger": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Sour Cream": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
   "Spaghetti": {
    "prev": null,
    "last": "2026-12-02"
+  },
+  "Sriracha": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Steamed Edamame": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Super Beef Hot Dog": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Sweet Pickle Relish": {
+   "prev": null,
+   "last": "2026-12-03"
   },
   "Sweet Potato Wedge Fries": {
    "prev": null,
@@ -182,28 +358,52 @@
    "last": "2026-12-02"
   },
   "Tandoori Naan": {
+   "prev": "2026-12-02",
+   "last": "2026-12-03"
+  },
+  "Thai Curry Veggie Burger": {
    "prev": null,
-   "last": "2026-12-02"
+   "last": "2026-12-03"
+  },
+  "Thai Herb Salad": {
+   "prev": null,
+   "last": "2026-12-03"
   },
   "Thin Cut Fries": {
-   "prev": null,
-   "last": "2026-12-02"
+   "prev": "2026-12-02",
+   "last": "2026-12-03"
   },
   "Tri Tip Garlic Herb Steak": {
    "prev": null,
    "last": "2026-12-02"
   },
+  "Vegetable Blend Caribbean": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Vegetarian Chicken Alfredo Bowl": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
   "Vegetarian Potato Soup": {
    "prev": null,
    "last": "2026-12-02"
+  },
+  "Very Berry Smoothie Bowl": {
+   "prev": null,
+   "last": "2026-12-03"
+  },
+  "Who Hash": {
+   "prev": null,
+   "last": "2026-12-03"
   },
   "Whole Green Beans": {
    "prev": null,
    "last": "2026-12-02"
   },
   "Yogurt & Fruit Bowl": {
-   "prev": null,
-   "last": "2026-12-02"
+   "prev": "2026-12-02",
+   "last": "2026-12-03"
   }
  }
 }
