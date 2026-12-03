@@ -27,7 +27,15 @@ HILL = {"Meals": [
 BOWL = {"Meals": [{"Name": "Dinner", "Stations": [
     st("Main Course", "Chicken Empanada Bowl"), st("Salads", "Salads and Wraps")]}]}
 
-fixtures = {"Ford": FORD, "Hillenbrand": HILL, "1bowl at Meredith Hall": BOWL}
+FORD["Meals"][0]["Hours"] = {"StartTime": "17:00:00", "EndTime": "21:00:00"}
+# weekend shape: Lunch marked Closed with no stations, Late Lunch actually served
+WINDSOR = {"Meals": [
+    {"Name": "Lunch", "Status": "Closed", "Hours": None, "Stations": []},
+    {"Name": "Late Lunch", "Status": "Open", "Hours": {"StartTime": "14:00:00", "EndTime": "17:00:00"},
+     "Stations": [st("Regent Grill", "Turkey Burger")]},
+    {"Name": "Dinner", "Status": "Closed", "Hours": None, "Stations": []}]}
+
+fixtures = {"Ford": FORD, "Hillenbrand": HILL, "1bowl at Meredith Hall": BOWL, "Windsor": WINDSOR}
 menu.fetch = lambda loc, d: fixtures.get(loc, {"Meals": []})
 
 tmp = Path(tempfile.mkdtemp())
@@ -52,6 +60,17 @@ assert "New:" not in out1                      # first run never flags new
 lunch = (tmp / "lunch-today.txt").read_text()
 assert (tmp / "dinner-tomorrow.txt").read_text().startswith("Dinner tomorrow, Thu Dec 3:")
 assert "Hillenbrand: Grilled Cheese" in lunch and "Bacon" not in lunch   # Late Lunch fallback
+
+# weekend-style closures
+assert "Windsor: Turkey Burger" in lunch, lunch                        # Closed Lunch -> Late Lunch
+assert "Windsor: closed or no menu" in out1                             # Closed Dinner
+j = json.loads((tmp / "menu.json").read_text())["meals"]
+courts = {c["name"]: c for c in j["dinner-today"]["courts"]}
+assert courts["Ford"]["status"] == "open" and courts["Ford"]["end"] == "21:00", courts["Ford"]
+assert courts["Windsor"]["status"] == "closed" and courts["Earhart"]["status"] == "closed"
+lcourts = {c["name"]: c for c in j["lunch-today"]["courts"]}
+assert lcourts["Windsor"]["start"] == "14:00" and lcourts["Windsor"]["items"] == ["Turkey Burger"]
+assert j["dinner-tomorrow"]["date"] == "2026-12-03"
 
 # next day: add a never-seen dish -> flagged new, in both morning and evening runs
 FORD["Meals"][0]["Stations"][1]["Items"].append({"Name": "Pot Roast"})
