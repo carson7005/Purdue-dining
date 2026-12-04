@@ -25,9 +25,13 @@
    "prev": null,
    "last": "2026-12-03"
   },
-  "Barbecue Pork Loin": {
+  "Baked Potato": {
    "prev": null,
-   "last": "2026-12-02"
+   "last": "2026-12-04"
+  },
+  "Barbecue Pork Loin": {
+   "prev": "2026-12-02",
+   "last": "2026-12-04"
   },
   "Battered Green Beans": {
    "prev": null,
@@ -301,6 +305,10 @@
    "prev": null,
    "last": "2026-12-02"
   },
+  "Maple Baked Beans": {
+   "prev": null,
+   "last": "2026-12-04"
+  },
   "Maple Belgian Waffle": {
    "prev": null,
    "last": "2026-12-04"
@@ -501,6 +509,10 @@
    "prev": "2026-12-03",
    "last": "2026-12-04"
   },
+  "Tomato Basil Soup": {
+   "prev": null,
+   "last": "2026-12-04"
+  },
   "Tomato Bisque Soup": {
    "prev": null,
    "last": "2026-12-04"
@@ -514,8 +526,8 @@
    "last": "2026-12-04"
   },
   "Vegetable Blend Caribbean": {
-   "prev": null,
-   "last": "2026-12-03"
+   "prev": "2026-12-03",
+   "last": "2026-12-04"
   },
   "Vegetarian Chicken Alfredo Bowl": {
    "prev": null,

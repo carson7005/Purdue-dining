@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T05:46-05:00",
+ "generated": "2026-12-04T17:39-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
@@ -39,14 +39,16 @@
      "items": [
       "Panko Breaded Fish",
       "Sidewinders French Fries",
-      "Sweet Potato Fries",
-      "Apple Special"
+      "Barbecue Pork Loin",
+      "Baked Potato"
      ],
      "all": [
       "Panko Breaded Fish",
       "Sidewinders French Fries",
       "Hush Puppies",
-      "Sweet Potato Fries",
+      "Barbecue Pork Loin",
+      "Baked Potato",
+      "Maple Baked Beans",
       "Apple Special",
       "Corn"
      ]
@@ -164,18 +166,18 @@
       "Rotini",
       "Garlic and Herb Breadstick",
       "Orange Tofu",
-      "Broccoli Florets",
+      "Vegetable Blend Caribbean",
       "Grilled Cheese",
-      "Cheddar Cauliflower Bisque"
+      "Tomato Bisque Soup"
      ],
      "all": [
       "Rotini",
       "Garlic and Herb Breadstick",
       "Orange Tofu",
-      "Broccoli Florets",
+      "Vegetable Blend Caribbean",
       "Grilled Cheese",
-      "Cheddar Cauliflower Bisque",
-      "Tomato Bisque Soup"
+      "Tomato Bisque Soup",
+      "Tomato Basil Soup"
      ]
     },
     {
@@ -184,12 +186,13 @@
      "start": "17:00",
      "end": "21:00",
      "items": [
+      "Rudy's Spanish Rice",
       "Cheese Flautas",
-      "Rachel's Refried Beans",
       "Beef Pot Roast",
       "Garlic Smashed Yukon Potatoes"
      ],
      "all": [
+      "Rudy's Spanish Rice",
       "Cheese Flautas",
       "Rachel's Refried Beans",
       "Beef Pot Roast",
