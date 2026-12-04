@@ -1,271 +1,11 @@
 {
- "generated": "2026-12-03T12:57-05:00",
+ "generated": "2026-12-04T03:45-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
    "when": "today",
-   "date": "2026-12-03",
-   "title": "Lunch today, Thu Dec 3",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "BBQ Chicken Breast",
-      "Breaded Onion Rings",
-      "Grilled Pierogies",
-      "Polish Kielbasa Sausage"
-     ],
-     "all": [
-      "BBQ Chicken Breast",
-      "Breaded Onion Rings",
-      "Grilled Pierogies",
-      "Polish Kielbasa Sausage",
-      "Sauteed Cabbage",
-      "Sour Cream"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Cowboy Butter Grilled Chicken",
-      "Roasted Broccolini",
-      "Chicken for Noodle & Rice Bowls",
-      "Roasted Corn"
-     ],
-     "all": [
-      "Cowboy Butter Grilled Chicken",
-      "Roasted Broccolini",
-      "Baked Beans",
-      "Chicken for Noodle & Rice Bowls",
-      "Roasted Corn",
-      "Pickled Cucumbers",
-      "Thai Herb Salad",
-      "Sriracha",
-      "Peanuts",
-      "Matchstick Carrots",
-      "Steamed Edamame",
-      "Lime Wedges"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Kevin's Macaroni & Cheese",
-      "Little Nero's Cheese Pizza",
-      "Roasted Beast Carved Ham",
-      "Vegetable Blend Caribbean"
-     ],
-     "all": [
-      "Kevin's Macaroni & Cheese",
-      "Little Nero's Cheese Pizza",
-      "Roasted Beast Carved Ham",
-      "Vegetable Blend Caribbean",
-      "Who Hash",
-      "Cindy Lu's Herb Potatoes"
-     ]
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Chicken Fajitas",
-      "Rudy's Spanish Rice",
-      "Smash Burger",
-      "Thin Cut Fries"
-     ],
-     "all": [
-      "Chicken Fajitas",
-      "Rudy's Spanish Rice",
-      "Santa Fe Corn",
-      "Smash Burger",
-      "Thin Cut Fries",
-      "Sauteed Mushrooms",
-      "Caramelized Onions",
-      "Peas"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "open",
-     "start": "10:00",
-     "end": "14:00",
-     "items": [
-      "Super Beef Hot Dog",
-      "Bratwurst"
-     ],
-     "all": [
-      "Super Beef Hot Dog",
-      "Bratwurst",
-      "Sauerkraut with Caraway Seed",
-      "Sweet Pickle Relish",
-      "Diced Onion",
-      "Thin Cut Fries",
-      "California Vegetables"
-     ]
-    },
-    {
-     "name": "1bowl",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Chicken Alfredo Bowl",
-      "Vegetarian Chicken Alfredo Bowl",
-      "Very Berry Smoothie Bowl",
-      "Yogurt & Fruit Bowl"
-     ],
-     "all": [
-      "Chicken Alfredo Bowl",
-      "Vegetarian Chicken Alfredo Bowl",
-      "Very Berry Smoothie Bowl",
-      "Yogurt & Fruit Bowl"
-     ]
-    }
-   ]
-  },
-  "dinner-today": {
-   "meal": "dinner",
-   "when": "today",
-   "date": "2026-12-03",
-   "title": "Dinner today, Thu Dec 3",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Hamburger",
-      "Thai Curry Veggie Burger",
-      "Rigatoni",
-      "Cheese Tortellini"
-     ],
-     "all": [
-      "Hamburger",
-      "Thai Curry Veggie Burger",
-      "Breaded Onion Rings",
-      "Rigatoni",
-      "Cheese Tortellini",
-      "Roasted Broccolini",
-      "Garlic Knot Rolls"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Cowboy Butter Grilled Chicken",
-      "Roasted Broccolini",
-      "African Jollof Rice with Chicken",
-      "Israeli Couscous"
-     ],
-     "all": [
-      "Cowboy Butter Grilled Chicken",
-      "Roasted Broccolini",
-      "Baked Beans",
-      "African Jollof Rice with Chicken",
-      "Israeli Couscous",
-      "African Curried Corn Kenya",
-      "African Black-Eyed Peas & Greens",
-      "Tandoori Naan"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Kevin's Macaroni & Cheese",
-      "Little Nero's Cheese Pizza",
-      "Roasted Beast Carved Ham",
-      "Vegetable Blend Caribbean"
-     ],
-     "all": [
-      "Kevin's Macaroni & Cheese",
-      "Little Nero's Cheese Pizza",
-      "Roasted Beast Carved Ham",
-      "Vegetable Blend Caribbean",
-      "Who Hash",
-      "Cindy Lu's Herb Potatoes"
-     ]
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Chorichicken",
-      "Marlow's Esquite Corn",
-      "Chicken Piccata",
-      "Mushroom and Asparagus Risotto"
-     ],
-     "all": [
-      "Chorichicken",
-      "Marlow's Esquite Corn",
-      "Chicken Piccata",
-      "Mushroom and Asparagus Risotto",
-      "Roasted Broccoli"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Super Beef Hot Dog",
-      "Bratwurst"
-     ],
-     "all": [
-      "Super Beef Hot Dog",
-      "Bratwurst",
-      "Sauerkraut with Caraway Seed",
-      "Sweet Pickle Relish",
-      "Diced Onion",
-      "Thin Cut Fries",
-      "California Vegetables"
-     ]
-    },
-    {
-     "name": "1bowl",
-     "status": "open",
-     "start": "17:00",
-     "end": "20:00",
-     "items": [
-      "Chicken Alfredo Bowl",
-      "Vegetarian Chicken Alfredo Bowl",
-      "Very Berry Smoothie Bowl",
-      "Yogurt & Fruit Bowl"
-     ],
-     "all": [
-      "Chicken Alfredo Bowl",
-      "Vegetarian Chicken Alfredo Bowl",
-      "Very Berry Smoothie Bowl",
-      "Yogurt & Fruit Bowl"
-     ]
-    }
-   ]
-  },
-  "lunch-tomorrow": {
-   "meal": "lunch",
-   "when": "tomorrow",
    "date": "2026-12-04",
-   "title": "Lunch tomorrow, Fri Dec 4",
+   "title": "Lunch today, Fri Dec 4",
    "courts": [
     {
      "name": "Earhart",
@@ -367,11 +107,11 @@
     }
    ]
   },
-  "dinner-tomorrow": {
+  "dinner-today": {
    "meal": "dinner",
-   "when": "tomorrow",
+   "when": "today",
    "date": "2026-12-04",
-   "title": "Dinner tomorrow, Fri Dec 4",
+   "title": "Dinner today, Fri Dec 4",
    "courts": [
     {
      "name": "Earhart",
@@ -476,6 +216,196 @@
      "all": [
       "Fried Cheese Ravioli Bowl",
       "Choco-Berry Chill Smoothie",
+      "Yogurt & Fruit Bowl"
+     ]
+    }
+   ]
+  },
+  "lunch-tomorrow": {
+   "meal": "lunch",
+   "when": "tomorrow",
+   "date": "2026-12-05",
+   "title": "Lunch tomorrow, Sat Dec 5",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Grilled Smoked Andouille Sausage",
+      "Sweet Pickle Relish",
+      "Chicken Huli Huli",
+      "Coconut Rice"
+     ],
+     "all": [
+      "Grilled Smoked Andouille Sausage",
+      "Sweet Pickle Relish",
+      "Creamy Coleslaw",
+      "Waffle Fries",
+      "Chicken Huli Huli",
+      "Coconut Rice",
+      "Roasted Fresh Asparagus",
+      "Sweet Plantains"
+     ]
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Scrambled Eggs",
+      "Hard Cooked Eggs",
+      "Pesto Tortellini",
+      "Chicken Breast Strip"
+     ],
+     "all": [
+      "Scrambled Eggs",
+      "Hard Cooked Eggs",
+      "Smokey Links",
+      "Potato Gems",
+      "French Toast Sticks",
+      "Powdered Sugar",
+      "Pesto Tortellini",
+      "Chicken Breast Strip",
+      "Roasted Broccoli",
+      "Fried Cheese Ravioli",
+      "New York Garlic Bread"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Wiley",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Shrimp Fajitas",
+      "Breaded Chicken Strips",
+      "Thin Cut Fries"
+     ],
+     "all": [
+      "Shrimp Fajitas",
+      "Breaded Chicken Strips",
+      "Thin Cut Fries",
+      "Garlic Roasted Green Beans"
+     ]
+    },
+    {
+     "name": "Windsor",
+     "status": "open",
+     "start": "14:00",
+     "end": "17:00",
+     "items": [
+      "Breaded Chicken Strips",
+      "Whipped Potatoes"
+     ],
+     "all": [
+      "Breaded Chicken Strips",
+      "Whipped Potatoes",
+      "Roasted Broccoli",
+      "Waffle Brinner Bar"
+     ]
+    },
+    {
+     "name": "1bowl",
+     "status": "closed",
+     "items": []
+    }
+   ]
+  },
+  "dinner-tomorrow": {
+   "meal": "dinner",
+   "when": "tomorrow",
+   "date": "2026-12-05",
+   "title": "Dinner tomorrow, Sat Dec 5",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Grilled Smoked Andouille Sausage",
+      "Sweet Pickle Relish",
+      "Nsayel's Chicken Drumsticks",
+      "Vegan Spicy Red Beans and Rice"
+     ],
+     "all": [
+      "Grilled Smoked Andouille Sausage",
+      "Sweet Pickle Relish",
+      "Creamy Coleslaw",
+      "Waffle Fries",
+      "Nsayel's Chicken Drumsticks",
+      "Vegan Spicy Red Beans and Rice",
+      "Baked Cheese Grits",
+      "Roasted Green Beans",
+      "Cornbread"
+     ]
+    },
+    {
+     "name": "Ford",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Wiley",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Shrimp Fajitas",
+      "Roasted Cajun Chicken Drumsticks",
+      "Wiley's White Cheddar Mac and Cheese"
+     ],
+     "all": [
+      "Shrimp Fajitas",
+      "Roasted Cajun Chicken Drumsticks",
+      "Wiley's White Cheddar Mac and Cheese",
+      "Cornbread",
+      "Creamy Coleslaw",
+      "California Vegetables"
+     ]
+    },
+    {
+     "name": "Windsor",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Breaded Chicken Strips",
+      "Whipped Potatoes"
+     ],
+     "all": [
+      "Breaded Chicken Strips",
+      "Whipped Potatoes",
+      "Roasted Broccoli",
+      "Waffle Brinner Bar"
+     ]
+    },
+    {
+     "name": "1bowl",
+     "status": "open",
+     "start": "17:00",
+     "end": "20:00",
+     "items": [
+      "Chicken and Waffle Bowl",
+      "Vegetarian Chicken and Waffle Bowl",
+      "Yogurt & Fruit Bowl"
+     ],
+     "all": [
+      "Chicken and Waffle Bowl",
+      "Vegetarian Chicken and Waffle Bowl",
       "Yogurt & Fruit Bowl"
      ]
     }
