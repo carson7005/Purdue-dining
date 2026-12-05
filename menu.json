@@ -1,235 +1,11 @@
 {
- "generated": "2026-12-04T22:00-05:00",
+ "generated": "2026-12-05T17:25-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
    "when": "today",
-   "date": "2026-12-04",
-   "title": "Lunch today, Fri Dec 4",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Fried Chicken",
-      "Honey",
-      "Creole Jambalaya",
-      "Vegan Jambalaya"
-     ],
-     "all": [
-      "Fried Chicken",
-      "Honey",
-      "Mike's Hot Honey",
-      "Maple Belgian Waffle",
-      "Whipped Potatoes",
-      "Creole Jambalaya",
-      "Vegan Jambalaya",
-      "Southern Collard Greens",
-      "Flame Roasted Sweet Potatoes",
-      "Cornbread"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Panko Breaded Fish",
-      "Sidewinders French Fries",
-      "Barbecue Pork Loin",
-      "Baked Potato"
-     ],
-     "all": [
-      "Panko Breaded Fish",
-      "Sidewinders French Fries",
-      "Hush Puppies",
-      "Barbecue Pork Loin",
-      "Baked Potato",
-      "Maple Baked Beans",
-      "Apple Special",
-      "Corn"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "closed",
-     "items": []
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Rudy's Spanish Rice",
-      "Rachel's Refried Beans",
-      "Whipped Potatoes",
-      "Broccoli Florets"
-     ],
-     "all": [
-      "Rudy's Spanish Rice",
-      "Rachel's Refried Beans",
-      "Whipped Potatoes",
-      "Broccoli Florets"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "open",
-     "start": "10:00",
-     "end": "14:00",
-     "items": [
-      "Mini Corn Dogs",
-      "Thin Cut Fries"
-     ],
-     "all": [
-      "Mini Corn Dogs",
-      "Thin Cut Fries",
-      "Italian Vegetable Blend"
-     ]
-    },
-    {
-     "name": "1bowl",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Fried Cheese Ravioli Bowl",
-      "Choco-Berry Chill Smoothie",
-      "Yogurt & Fruit Bowl"
-     ],
-     "all": [
-      "Fried Cheese Ravioli Bowl",
-      "Choco-Berry Chill Smoothie",
-      "Yogurt & Fruit Bowl"
-     ]
-    }
-   ]
-  },
-  "dinner-today": {
-   "meal": "dinner",
-   "when": "today",
-   "date": "2026-12-04",
-   "title": "Dinner today, Fri Dec 4",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Grilled Ham and Cheese",
-      "Crinkle Cut Fries",
-      "Japanese Vegetable Curry",
-      "Fried Chicken"
-     ],
-     "all": [
-      "Grilled Ham and Cheese",
-      "Crinkle Cut Fries",
-      "Japanese Vegetable Curry",
-      "Fried Chicken",
-      "Yellow Long Grain Rice",
-      "Lemon Wedges",
-      "Roasted Broccoli"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Fish Squares",
-      "Sidewinders French Fries",
-      "Mini Corn Dogs",
-      "Mozzarella Sticks"
-     ],
-     "all": [
-      "Fish Squares",
-      "Sidewinders French Fries",
-      "Hush Puppies",
-      "Mini Corn Dogs",
-      "Mozzarella Sticks",
-      "Cheddar Jalapeno Potato Nugget",
-      "Pretzel Breadsticks"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "open",
-     "start": "16:00",
-     "end": "21:00",
-     "items": [
-      "Rotini",
-      "Garlic and Herb Breadstick",
-      "Orange Tofu",
-      "Vegetable Blend Caribbean",
-      "Grilled Cheese",
-      "Tomato Bisque Soup"
-     ],
-     "all": [
-      "Rotini",
-      "Garlic and Herb Breadstick",
-      "Orange Tofu",
-      "Vegetable Blend Caribbean",
-      "Grilled Cheese",
-      "Tomato Bisque Soup",
-      "Tomato Basil Soup"
-     ]
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Rudy's Spanish Rice",
-      "Cheese Flautas",
-      "Chicken Piccata",
-      "Garlic Smashed Yukon Potatoes"
-     ],
-     "all": [
-      "Rudy's Spanish Rice",
-      "Cheese Flautas",
-      "Rachel's Refried Beans",
-      "Chicken Piccata",
-      "Garlic Smashed Yukon Potatoes",
-      "Cooked Carrots",
-      "Peas",
-      "Biscuit"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "closed",
-     "items": []
-    },
-    {
-     "name": "1bowl",
-     "status": "open",
-     "start": "17:00",
-     "end": "20:00",
-     "items": [
-      "Cheese Ravioli Bowl",
-      "Choco-Berry Chill Smoothie",
-      "Yogurt & Fruit Bowl"
-     ],
-     "all": [
-      "Cheese Ravioli Bowl",
-      "Choco-Berry Chill Smoothie",
-      "Yogurt & Fruit Bowl"
-     ]
-    }
-   ]
-  },
-  "lunch-tomorrow": {
-   "meal": "lunch",
-   "when": "tomorrow",
    "date": "2026-12-05",
-   "title": "Lunch tomorrow, Sat Dec 5",
+   "title": "Lunch today, Sat Dec 5",
    "courts": [
     {
      "name": "Earhart",
@@ -262,7 +38,7 @@
       "Scrambled Eggs",
       "Hard Cooked Eggs",
       "Pesto Tortellini",
-      "Chicken Breast Strip"
+      "Fiery Chicken Fingers"
      ],
      "all": [
       "Scrambled Eggs",
@@ -272,7 +48,7 @@
       "French Toast Sticks",
       "Powdered Sugar",
       "Pesto Tortellini",
-      "Chicken Breast Strip",
+      "Fiery Chicken Fingers",
       "Roasted Broccoli",
       "Fried Cheese Ravioli",
       "New York Garlic Bread"
@@ -323,11 +99,11 @@
     }
    ]
   },
-  "dinner-tomorrow": {
+  "dinner-today": {
    "meal": "dinner",
-   "when": "tomorrow",
+   "when": "today",
    "date": "2026-12-05",
-   "title": "Dinner tomorrow, Sat Dec 5",
+   "title": "Dinner today, Sat Dec 5",
    "courts": [
     {
      "name": "Earhart",
@@ -412,6 +188,194 @@
       "Vegetarian Chicken and Waffle Bowl",
       "Yogurt & Fruit Bowl"
      ]
+    }
+   ]
+  },
+  "lunch-tomorrow": {
+   "meal": "lunch",
+   "when": "tomorrow",
+   "date": "2026-12-06",
+   "title": "Lunch tomorrow, Sun Dec 6",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Corn Dog",
+      "Sidewinders French Fries",
+      "Swedish Meatballs",
+      "Whipped Potatoes"
+     ],
+     "all": [
+      "Corn Dog",
+      "Sidewinders French Fries",
+      "Swedish Meatballs",
+      "Whipped Potatoes",
+      "Sauteed Seasoned Mushrooms",
+      "Green Beans"
+     ]
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Popcorn Chicken",
+      "Thin Cut Fries",
+      "Beef & Noodles",
+      "Vegan Lentil and Mushroom Stew"
+     ],
+     "all": [
+      "Popcorn Chicken",
+      "Thin Cut Fries",
+      "Beef & Noodles",
+      "Vegan Lentil and Mushroom Stew",
+      "Whipped Potatoes",
+      "Israeli Couscous",
+      "Green Beans"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Wiley",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Windsor",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "EDC Bowl",
+      "Chopped Green Onions"
+     ],
+     "all": [
+      "EDC Bowl",
+      "Chopped Green Onions",
+      "Whole Green Beans"
+     ]
+    },
+    {
+     "name": "1bowl",
+     "status": "closed",
+     "items": []
+    }
+   ]
+  },
+  "dinner-tomorrow": {
+   "meal": "dinner",
+   "when": "tomorrow",
+   "date": "2026-12-06",
+   "title": "Dinner tomorrow, Sun Dec 6",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Corn Dog",
+      "Sidewinders French Fries",
+      "Boneless Chicken Wings",
+      "Vegan Chik Nuggets"
+     ],
+     "all": [
+      "Corn Dog",
+      "Sidewinders French Fries",
+      "Boneless Chicken Wings",
+      "Vegan Chik Nuggets"
+     ]
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Popcorn Chicken",
+      "Thin Cut Fries",
+      "Beef & Noodles",
+      "Vegan Lentil and Mushroom Stew"
+     ],
+     "all": [
+      "Popcorn Chicken",
+      "Thin Cut Fries",
+      "Beef & Noodles",
+      "Vegan Lentil and Mushroom Stew",
+      "Whipped Potatoes",
+      "Israeli Couscous",
+      "Green Beans"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Sausage Patty",
+      "Scrambled Eggs",
+      "Jumbo Cheese Ravioli",
+      "Garlic and Herb Breadstick",
+      "Spicy Breaded Chicken Breast",
+      "Crinkle Cut Fries"
+     ],
+     "all": [
+      "Sausage Patty",
+      "Scrambled Eggs",
+      "French Toast Sticks",
+      "Jumbo Cheese Ravioli",
+      "Garlic and Herb Breadstick",
+      "Spicy Breaded Chicken Breast",
+      "Crinkle Cut Fries",
+      "Whole Green Beans"
+     ]
+    },
+    {
+     "name": "Wiley",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Carne Adobada",
+      "Spicy Breaded Chicken Breast",
+      "Seasoned Curly Fries"
+     ],
+     "all": [
+      "Carne Adobada",
+      "Spicy Breaded Chicken Breast",
+      "Seasoned Curly Fries",
+      "Peas"
+     ]
+    },
+    {
+     "name": "Windsor",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Taco Seasoned Ground Beef",
+      "Diced Chicken for Burrito Bowl"
+     ],
+     "all": [
+      "Taco Seasoned Ground Beef",
+      "Diced Chicken for Burrito Bowl",
+      "Burrito Bar",
+      "Sofritas"
+     ]
+    },
+    {
+     "name": "1bowl",
+     "status": "closed",
+     "items": []
     }
    ]
   }
