@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T17:39-05:00",
+ "generated": "2026-12-04T22:00-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
@@ -124,13 +124,13 @@
       "Grilled Ham and Cheese",
       "Crinkle Cut Fries",
       "Japanese Vegetable Curry",
-      "Blackened Tilapia"
+      "Fried Chicken"
      ],
      "all": [
       "Grilled Ham and Cheese",
       "Crinkle Cut Fries",
       "Japanese Vegetable Curry",
-      "Blackened Tilapia",
+      "Fried Chicken",
       "Yellow Long Grain Rice",
       "Lemon Wedges",
       "Roasted Broccoli"
@@ -142,13 +142,13 @@
      "start": "17:00",
      "end": "21:00",
      "items": [
-      "Panko Breaded Fish",
+      "Fish Squares",
       "Sidewinders French Fries",
       "Mini Corn Dogs",
       "Mozzarella Sticks"
      ],
      "all": [
-      "Panko Breaded Fish",
+      "Fish Squares",
       "Sidewinders French Fries",
       "Hush Puppies",
       "Mini Corn Dogs",
@@ -188,17 +188,18 @@
      "items": [
       "Rudy's Spanish Rice",
       "Cheese Flautas",
-      "Beef Pot Roast",
+      "Chicken Piccata",
       "Garlic Smashed Yukon Potatoes"
      ],
      "all": [
       "Rudy's Spanish Rice",
       "Cheese Flautas",
       "Rachel's Refried Beans",
-      "Beef Pot Roast",
+      "Chicken Piccata",
       "Garlic Smashed Yukon Potatoes",
       "Cooked Carrots",
-      "Peas"
+      "Peas",
+      "Biscuit"
      ]
     },
     {
@@ -212,12 +213,12 @@
      "start": "17:00",
      "end": "20:00",
      "items": [
-      "Fried Cheese Ravioli Bowl",
+      "Cheese Ravioli Bowl",
       "Choco-Berry Chill Smoothie",
       "Yogurt & Fruit Bowl"
      ],
      "all": [
-      "Fried Cheese Ravioli Bowl",
+      "Cheese Ravioli Bowl",
       "Choco-Berry Chill Smoothie",
       "Yogurt & Fruit Bowl"
      ]
