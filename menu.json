@@ -1,201 +1,11 @@
 {
- "generated": "2026-12-05T21:40-05:00",
+ "generated": "2026-12-06T17:25-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
    "when": "today",
-   "date": "2026-12-05",
-   "title": "Lunch today, Sat Dec 5",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Grilled Smoked Andouille Sausage",
-      "Sweet Pickle Relish",
-      "Chicken Huli Huli",
-      "Coconut Rice"
-     ],
-     "all": [
-      "Grilled Smoked Andouille Sausage",
-      "Sweet Pickle Relish",
-      "Creamy Coleslaw",
-      "Waffle Fries",
-      "Chicken Huli Huli",
-      "Coconut Rice",
-      "Roasted Fresh Asparagus",
-      "Sweet Plantains"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Scrambled Eggs",
-      "Hard Cooked Eggs",
-      "Pesto Tortellini",
-      "Fiery Chicken Fingers"
-     ],
-     "all": [
-      "Scrambled Eggs",
-      "Hard Cooked Eggs",
-      "Smokey Links",
-      "Potato Gems",
-      "French Toast Sticks",
-      "Powdered Sugar",
-      "Pesto Tortellini",
-      "Fiery Chicken Fingers",
-      "Roasted Broccoli",
-      "Fried Cheese Ravioli",
-      "New York Garlic Bread"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "closed",
-     "items": []
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Shrimp Fajitas",
-      "Breaded Chicken Strips",
-      "Thin Cut Fries"
-     ],
-     "all": [
-      "Shrimp Fajitas",
-      "Breaded Chicken Strips",
-      "Thin Cut Fries",
-      "Garlic Roasted Green Beans"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "open",
-     "start": "14:00",
-     "end": "17:00",
-     "items": [
-      "Breaded Chicken Strips",
-      "Whipped Potatoes"
-     ],
-     "all": [
-      "Breaded Chicken Strips",
-      "Whipped Potatoes",
-      "Roasted Broccoli",
-      "Waffle Brinner Bar"
-     ]
-    },
-    {
-     "name": "1bowl",
-     "status": "closed",
-     "items": []
-    }
-   ]
-  },
-  "dinner-today": {
-   "meal": "dinner",
-   "when": "today",
-   "date": "2026-12-05",
-   "title": "Dinner today, Sat Dec 5",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Grilled Smoked Andouille Sausage",
-      "Sweet Pickle Relish",
-      "Nsayel's Chicken Drumsticks",
-      "Vegan Spicy Red Beans and Rice"
-     ],
-     "all": [
-      "Grilled Smoked Andouille Sausage",
-      "Sweet Pickle Relish",
-      "Creamy Coleslaw",
-      "Waffle Fries",
-      "Nsayel's Chicken Drumsticks",
-      "Vegan Spicy Red Beans and Rice",
-      "Baked Cheese Grits",
-      "Roasted Green Beans",
-      "Cornbread"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "closed",
-     "items": []
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "closed",
-     "items": []
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Shrimp Fajitas",
-      "Breaded Chicken Strips",
-      "Wiley's White Cheddar Mac and Cheese"
-     ],
-     "all": [
-      "Shrimp Fajitas",
-      "Breaded Chicken Strips",
-      "Wiley's White Cheddar Mac and Cheese",
-      "Cornbread",
-      "Creamy Coleslaw",
-      "California Vegetables"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Breaded Chicken Strips",
-      "Whipped Potatoes"
-     ],
-     "all": [
-      "Breaded Chicken Strips",
-      "Whipped Potatoes",
-      "Roasted Broccoli",
-      "Waffle Brinner Bar"
-     ]
-    },
-    {
-     "name": "1bowl",
-     "status": "open",
-     "start": "17:00",
-     "end": "20:00",
-     "items": [
-      "Chicken and Waffle Bowl",
-      "Vegetarian Chicken and Waffle Bowl",
-      "Yogurt & Fruit Bowl"
-     ],
-     "all": [
-      "Chicken and Waffle Bowl",
-      "Vegetarian Chicken and Waffle Bowl",
-      "Yogurt & Fruit Bowl"
-     ]
-    }
-   ]
-  },
-  "lunch-tomorrow": {
-   "meal": "lunch",
-   "when": "tomorrow",
    "date": "2026-12-06",
-   "title": "Lunch tomorrow, Sun Dec 6",
+   "title": "Lunch today, Sun Dec 6",
    "courts": [
     {
      "name": "Earhart",
@@ -225,14 +35,14 @@
      "items": [
       "Popcorn Chicken",
       "Thin Cut Fries",
-      "Beef & Noodles",
-      "Vegan Lentil and Mushroom Stew"
+      "Vegan Lentil and Mushroom Stew",
+      "Pork loin"
      ],
      "all": [
       "Popcorn Chicken",
       "Thin Cut Fries",
-      "Beef & Noodles",
       "Vegan Lentil and Mushroom Stew",
+      "Pork loin",
       "Whipped Potatoes",
       "Israeli Couscous",
       "Green Beans"
@@ -270,11 +80,11 @@
     }
    ]
   },
-  "dinner-tomorrow": {
+  "dinner-today": {
    "meal": "dinner",
-   "when": "tomorrow",
+   "when": "today",
    "date": "2026-12-06",
-   "title": "Dinner tomorrow, Sun Dec 6",
+   "title": "Dinner today, Sun Dec 6",
    "courts": [
     {
      "name": "Earhart",
@@ -376,6 +186,220 @@
      "name": "1bowl",
      "status": "closed",
      "items": []
+    }
+   ]
+  },
+  "lunch-tomorrow": {
+   "meal": "lunch",
+   "when": "tomorrow",
+   "date": "2026-12-07",
+   "title": "Lunch tomorrow, Mon Dec 7",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "unknown",
+     "items": []
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Crispy Buffalo Chicken Sandwich",
+      "Whole Green Beans",
+      "Make Your Own Korean Pork Tacos"
+     ],
+     "all": [
+      "Crispy Buffalo Chicken Sandwich",
+      "Whole Green Beans",
+      "Potato Gems",
+      "Make Your Own Korean Pork Tacos"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Pasta Carbonara",
+      "Texas Toast Garlic Bread",
+      "Vegan Basil Tofu",
+      "Chicken Tikka Masala",
+      "Chickpea Tikka Masala"
+     ],
+     "all": [
+      "Pasta Carbonara",
+      "Texas Toast Garlic Bread",
+      "Vegan Basil Tofu",
+      "Chicken Tikka Masala",
+      "Chickpea Tikka Masala",
+      "Garam Masala Spice",
+      "Curried Cauliflower",
+      "Tandoori Naan"
+     ]
+    },
+    {
+     "name": "Wiley",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Chicken Tinga",
+      "Lilian's Poblano Rice",
+      "Smoked Corned Beef",
+      "Seedless Rye Bread"
+     ],
+     "all": [
+      "Chicken Tinga",
+      "Lilian's Poblano Rice",
+      "Santa Fe Corn",
+      "Smoked Corned Beef",
+      "Seedless Rye Bread",
+      "Swiss Cheese",
+      "Sauteed Cabbage"
+     ]
+    },
+    {
+     "name": "Windsor",
+     "status": "open",
+     "start": "10:00",
+     "end": "14:00",
+     "items": [
+      "Pesto Firebraised Chicken",
+      "Blackened Beef Burger"
+     ],
+     "all": [
+      "Pesto Firebraised Chicken",
+      "Blackened Beef Burger",
+      "Charred Green Onions",
+      "Onion Petals"
+     ]
+    },
+    {
+     "name": "1bowl",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Purdue Pete Chicken Bowl",
+      "Purdue Pete Vegetarian Chicken Bowl",
+      "Green Goddess Smoothie Bowl",
+      "Yogurt & Fruit Bowl"
+     ],
+     "all": [
+      "Purdue Pete Chicken Bowl",
+      "Purdue Pete Vegetarian Chicken Bowl",
+      "Green Goddess Smoothie Bowl",
+      "Yogurt & Fruit Bowl"
+     ]
+    }
+   ]
+  },
+  "dinner-tomorrow": {
+   "meal": "dinner",
+   "when": "tomorrow",
+   "date": "2026-12-07",
+   "title": "Dinner tomorrow, Mon Dec 7",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "unknown",
+     "items": []
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Flame Grilled Burger Bar",
+      "Caramelized Onions",
+      "Make Your Own Korean Pork Tacos"
+     ],
+     "all": [
+      "Flame Grilled Burger Bar",
+      "Caramelized Onions",
+      "Potato Gems",
+      "Make Your Own Korean Pork Tacos"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Pasta Carbonara",
+      "Texas Toast Garlic Bread",
+      "Vegan Basil Tofu",
+      "Chicken Tikka Masala",
+      "Chickpea Tikka Masala"
+     ],
+     "all": [
+      "Pasta Carbonara",
+      "Texas Toast Garlic Bread",
+      "Vegan Basil Tofu",
+      "Chicken Tikka Masala",
+      "Chickpea Tikka Masala",
+      "Garam Masala Spice",
+      "Curried Cauliflower",
+      "Tandoori Naan"
+     ]
+    },
+    {
+     "name": "Wiley",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Wiley's Chicken Tacos",
+      "Seasoned Fried Potatoes",
+      "Chicken Parmigiana",
+      "Rotini"
+     ],
+     "all": [
+      "Wiley's Chicken Tacos",
+      "Seasoned Fried Potatoes",
+      "Chicken Parmigiana",
+      "Rotini",
+      "Peas"
+     ]
+    },
+    {
+     "name": "Windsor",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Pesto Firebraised Chicken",
+      "Blackened Beef Burger"
+     ],
+     "all": [
+      "Pesto Firebraised Chicken",
+      "Blackened Beef Burger",
+      "Charred Green Onions",
+      "Onion Petals"
+     ]
+    },
+    {
+     "name": "1bowl",
+     "status": "open",
+     "start": "17:00",
+     "end": "20:00",
+     "items": [
+      "Purdue Pete Chicken Bowl",
+      "Purdue Pete Vegetarian Chicken Bowl",
+      "Green Goddess Smoothie Bowl",
+      "Yogurt & Fruit Bowl"
+     ],
+     "all": [
+      "Purdue Pete Chicken Bowl",
+      "Purdue Pete Vegetarian Chicken Bowl",
+      "Green Goddess Smoothie Bowl",
+      "Yogurt & Fruit Bowl"
+     ]
     }
    ]
   }

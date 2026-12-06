@@ -41,6 +41,10 @@
    "prev": null,
    "last": "2026-12-02"
   },
+  "Beef & Noodles": {
+   "prev": null,
+   "last": "2026-12-06"
+  },
   "Beef Birria": {
    "prev": null,
    "last": "2026-12-02"
@@ -62,8 +66,8 @@
    "last": "2026-12-02"
   },
   "Boneless Chicken Wings": {
-   "prev": null,
-   "last": "2026-12-02"
+   "prev": "2026-12-02",
+   "last": "2026-12-06"
   },
   "Bratwurst": {
    "prev": null,
@@ -89,6 +93,10 @@
    "prev": null,
    "last": "2026-12-02"
   },
+  "Burrito Bar": {
+   "prev": null,
+   "last": "2026-12-06"
+  },
   "California Vegetables": {
    "prev": "2026-12-03",
    "last": "2026-12-05"
@@ -96,6 +104,10 @@
   "Caramelized Onions": {
    "prev": null,
    "last": "2026-12-03"
+  },
+  "Carne Adobada": {
+   "prev": null,
+   "last": "2026-12-06"
   },
   "Cheddar Cauliflower Bisque": {
    "prev": null,
@@ -161,6 +173,10 @@
    "prev": null,
    "last": "2026-12-04"
   },
+  "Chopped Green Onions": {
+   "prev": null,
+   "last": "2026-12-06"
+  },
   "Chorichicken": {
    "prev": null,
    "last": "2026-12-03"
@@ -181,6 +197,10 @@
    "prev": null,
    "last": "2026-12-04"
   },
+  "Corn Dog": {
+   "prev": null,
+   "last": "2026-12-06"
+  },
   "Cornbread": {
    "prev": "2026-12-04",
    "last": "2026-12-05"
@@ -198,8 +218,8 @@
    "last": "2026-12-04"
   },
   "Crinkle Cut Fries": {
-   "prev": "2026-12-02",
-   "last": "2026-12-04"
+   "prev": "2026-12-04",
+   "last": "2026-12-06"
   },
   "Curried Cauliflower": {
    "prev": null,
@@ -209,9 +229,17 @@
    "prev": null,
    "last": "2026-12-02"
   },
+  "Diced Chicken for Burrito Bowl": {
+   "prev": null,
+   "last": "2026-12-06"
+  },
   "Diced Onion": {
    "prev": null,
    "last": "2026-12-03"
+  },
+  "EDC Bowl": {
+   "prev": null,
+   "last": "2026-12-06"
   },
   "Fajita Peppers and Onions": {
    "prev": null,
@@ -234,8 +262,8 @@
    "last": "2026-12-02"
   },
   "French Toast Sticks": {
-   "prev": null,
-   "last": "2026-12-05"
+   "prev": "2026-12-05",
+   "last": "2026-12-06"
   },
   "Fried Cheese Ravioli": {
    "prev": null,
@@ -282,12 +310,16 @@
    "last": "2026-12-04"
   },
   "Garlic and Herb Breadstick": {
-   "prev": null,
-   "last": "2026-12-04"
+   "prev": "2026-12-04",
+   "last": "2026-12-06"
   },
   "General Tso Chicken": {
    "prev": null,
    "last": "2026-12-02"
+  },
+  "Green Beans": {
+   "prev": null,
+   "last": "2026-12-06"
   },
   "Grilled Cheese": {
    "prev": "2026-12-02",
@@ -326,8 +358,8 @@
    "last": "2026-12-04"
   },
   "Israeli Couscous": {
-   "prev": null,
-   "last": "2026-12-03"
+   "prev": "2026-12-03",
+   "last": "2026-12-06"
   },
   "Italian Vegetable Blend": {
    "prev": null,
@@ -336,6 +368,10 @@
   "Japanese Vegetable Curry": {
    "prev": null,
    "last": "2026-12-04"
+  },
+  "Jumbo Cheese Ravioli": {
+   "prev": null,
+   "last": "2026-12-06"
   },
   "Kevin's Macaroni & Cheese": {
    "prev": null,
@@ -422,8 +458,8 @@
    "last": "2026-12-03"
   },
   "Peas": {
-   "prev": "2026-12-03",
-   "last": "2026-12-04"
+   "prev": "2026-12-04",
+   "last": "2026-12-06"
   },
   "Pesto Tortellini": {
    "prev": null,
@@ -441,9 +477,17 @@
    "prev": null,
    "last": "2026-12-03"
   },
+  "Popcorn Chicken": {
+   "prev": null,
+   "last": "2026-12-06"
+  },
   "Pork Potstickers": {
    "prev": null,
    "last": "2026-12-02"
+  },
+  "Pork loin": {
+   "prev": null,
+   "last": "2026-12-06"
   },
   "Potato Gems": {
    "prev": null,
@@ -525,6 +569,10 @@
    "prev": null,
    "last": "2026-12-03"
   },
+  "Sausage Patty": {
+   "prev": null,
+   "last": "2026-12-06"
+  },
   "Sauteed Cabbage": {
    "prev": null,
    "last": "2026-12-03"
@@ -533,17 +581,25 @@
    "prev": null,
    "last": "2026-12-03"
   },
-  "Scrambled Eggs": {
+  "Sauteed Seasoned Mushrooms": {
    "prev": null,
-   "last": "2026-12-05"
+   "last": "2026-12-06"
+  },
+  "Scrambled Eggs": {
+   "prev": "2026-12-05",
+   "last": "2026-12-06"
+  },
+  "Seasoned Curly Fries": {
+   "prev": null,
+   "last": "2026-12-06"
   },
   "Shrimp Fajitas": {
    "prev": null,
    "last": "2026-12-05"
   },
   "Sidewinders French Fries": {
-   "prev": null,
-   "last": "2026-12-04"
+   "prev": "2026-12-04",
+   "last": "2026-12-06"
   },
   "Smash Burger": {
    "prev": null,
@@ -552,6 +608,10 @@
   "Smokey Links": {
    "prev": null,
    "last": "2026-12-05"
+  },
+  "Sofritas": {
+   "prev": null,
+   "last": "2026-12-06"
   },
   "Sour Cream": {
    "prev": null,
@@ -565,6 +625,10 @@
    "prev": null,
    "last": "2026-12-02"
   },
+  "Spicy Breaded Chicken Breast": {
+   "prev": null,
+   "last": "2026-12-06"
+  },
   "Sriracha": {
    "prev": null,
    "last": "2026-12-03"
@@ -576,6 +640,10 @@
   "Super Beef Hot Dog": {
    "prev": null,
    "last": "2026-12-03"
+  },
+  "Swedish Meatballs": {
+   "prev": null,
+   "last": "2026-12-06"
   },
   "Sweet Pickle Relish": {
    "prev": "2026-12-03",
@@ -597,6 +665,10 @@
    "prev": null,
    "last": "2026-12-02"
   },
+  "Taco Seasoned Ground Beef": {
+   "prev": null,
+   "last": "2026-12-06"
+  },
   "Tandoori Naan": {
    "prev": "2026-12-02",
    "last": "2026-12-03"
@@ -610,8 +682,8 @@
    "last": "2026-12-03"
   },
   "Thin Cut Fries": {
-   "prev": "2026-12-04",
-   "last": "2026-12-05"
+   "prev": "2026-12-05",
+   "last": "2026-12-06"
   },
   "Tomato Basil Soup": {
    "prev": null,
@@ -625,9 +697,17 @@
    "prev": null,
    "last": "2026-12-02"
   },
+  "Vegan Chik Nuggets": {
+   "prev": null,
+   "last": "2026-12-06"
+  },
   "Vegan Jambalaya": {
    "prev": null,
    "last": "2026-12-04"
+  },
+  "Vegan Lentil and Mushroom Stew": {
+   "prev": null,
+   "last": "2026-12-06"
   },
   "Vegan Spicy Red Beans and Rice": {
    "prev": null,
@@ -662,16 +742,16 @@
    "last": "2026-12-05"
   },
   "Whipped Potatoes": {
-   "prev": "2026-12-04",
-   "last": "2026-12-05"
+   "prev": "2026-12-05",
+   "last": "2026-12-06"
   },
   "Who Hash": {
    "prev": null,
    "last": "2026-12-03"
   },
   "Whole Green Beans": {
-   "prev": null,
-   "last": "2026-12-02"
+   "prev": "2026-12-02",
+   "last": "2026-12-06"
   },
   "Wiley's White Cheddar Mac and Cheese": {
    "prev": null,
