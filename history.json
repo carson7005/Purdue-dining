@@ -281,6 +281,10 @@
    "prev": null,
    "last": "2026-12-02"
   },
+  "Fries": {
+   "prev": null,
+   "last": "2026-12-06"
+  },
   "Fruit Punch Smoothie Bowl": {
    "prev": null,
    "last": "2026-12-02"
@@ -388,6 +392,10 @@
   "Lime Wedges": {
    "prev": null,
    "last": "2026-12-03"
+  },
+  "Linguine w/marinara": {
+   "prev": null,
+   "last": "2026-12-06"
   },
   "Little Nero's Cheese Pizza": {
    "prev": null,
@@ -498,8 +506,8 @@
    "last": "2026-12-05"
   },
   "Pretzel Breadsticks": {
-   "prev": null,
-   "last": "2026-12-04"
+   "prev": "2026-12-04",
+   "last": "2026-12-06"
   },
   "Rachel's Refried Beans": {
    "prev": "2026-12-02",
