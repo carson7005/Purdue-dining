@@ -1,200 +1,11 @@
 {
- "generated": "2026-12-06T21:48-05:00",
+ "generated": "2026-12-07T23:31-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
    "when": "today",
-   "date": "2026-12-06",
-   "title": "Lunch today, Sun Dec 6",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Corn Dog",
-      "Sidewinders French Fries",
-      "Swedish Meatballs",
-      "Whipped Potatoes"
-     ],
-     "all": [
-      "Corn Dog",
-      "Sidewinders French Fries",
-      "Swedish Meatballs",
-      "Whipped Potatoes",
-      "Sauteed Seasoned Mushrooms",
-      "Green Beans"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Popcorn Chicken",
-      "Thin Cut Fries",
-      "Vegan Lentil and Mushroom Stew",
-      "Pork loin"
-     ],
-     "all": [
-      "Popcorn Chicken",
-      "Thin Cut Fries",
-      "Vegan Lentil and Mushroom Stew",
-      "Pork loin",
-      "Whipped Potatoes",
-      "Israeli Couscous",
-      "Green Beans"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "closed",
-     "items": []
-    },
-    {
-     "name": "Wiley",
-     "status": "closed",
-     "items": []
-    },
-    {
-     "name": "Windsor",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "EDC Bowl",
-      "Chopped Green Onions"
-     ],
-     "all": [
-      "EDC Bowl",
-      "Chopped Green Onions",
-      "Whole Green Beans"
-     ]
-    },
-    {
-     "name": "1bowl",
-     "status": "closed",
-     "items": []
-    }
-   ]
-  },
-  "dinner-today": {
-   "meal": "dinner",
-   "when": "today",
-   "date": "2026-12-06",
-   "title": "Dinner today, Sun Dec 6",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Corn Dog",
-      "Sidewinders French Fries",
-      "Boneless Chicken Wings",
-      "Linguine w/marinara"
-     ],
-     "all": [
-      "Corn Dog",
-      "Sidewinders French Fries",
-      "Boneless Chicken Wings",
-      "Linguine w/marinara"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Boneless Chicken Wings",
-      "Thin Cut Fries",
-      "Beef & Noodles",
-      "Vegan Lentil and Mushroom Stew"
-     ],
-     "all": [
-      "Boneless Chicken Wings",
-      "Thin Cut Fries",
-      "Beef & Noodles",
-      "Vegan Lentil and Mushroom Stew",
-      "Whipped Potatoes",
-      "Israeli Couscous",
-      "Green Beans",
-      "Pretzel Breadsticks"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Sausage Patty",
-      "Scrambled Eggs",
-      "Jumbo Cheese Ravioli",
-      "Garlic and Herb Breadstick",
-      "Spicy Breaded Chicken Breast",
-      "Crinkle Cut Fries"
-     ],
-     "all": [
-      "Sausage Patty",
-      "Scrambled Eggs",
-      "French Toast Sticks",
-      "Jumbo Cheese Ravioli",
-      "Garlic and Herb Breadstick",
-      "Spicy Breaded Chicken Breast",
-      "Crinkle Cut Fries",
-      "Whole Green Beans"
-     ]
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Carne Adobada",
-      "Spicy Breaded Chicken Breast",
-      "Peas"
-     ],
-     "all": [
-      "Carne Adobada",
-      "Spicy Breaded Chicken Breast",
-      "Peas",
-      "Fries"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Taco Seasoned Ground Beef",
-      "Diced Chicken for Burrito Bowl"
-     ],
-     "all": [
-      "Taco Seasoned Ground Beef",
-      "Diced Chicken for Burrito Bowl",
-      "Burrito Bar",
-      "Sofritas"
-     ]
-    },
-    {
-     "name": "1bowl",
-     "status": "closed",
-     "items": []
-    }
-   ]
-  },
-  "lunch-tomorrow": {
-   "meal": "lunch",
-   "when": "tomorrow",
    "date": "2026-12-07",
-   "title": "Lunch tomorrow, Mon Dec 7",
+   "title": "Lunch today, Mon Dec 7",
    "courts": [
     {
      "name": "Earhart",
@@ -311,11 +122,11 @@
     }
    ]
   },
-  "dinner-tomorrow": {
+  "dinner-today": {
    "meal": "dinner",
-   "when": "tomorrow",
+   "when": "today",
    "date": "2026-12-07",
-   "title": "Dinner tomorrow, Mon Dec 7",
+   "title": "Dinner today, Mon Dec 7",
    "courts": [
     {
      "name": "Earhart",
@@ -430,6 +241,261 @@
       "Purdue Pete Chicken Bowl",
       "Purdue Pete Vegetarian Chicken Bowl",
       "Green Goddess Smoothie Bowl",
+      "Yogurt & Fruit Bowl"
+     ]
+    }
+   ]
+  },
+  "lunch-tomorrow": {
+   "meal": "lunch",
+   "when": "tomorrow",
+   "date": "2026-12-08",
+   "title": "Lunch tomorrow, Tue Dec 8",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Popcorn Shrimp",
+      "Build Your Own Fish Tacos",
+      "Lasagna",
+      "Roasted Brussels Sprouts"
+     ],
+     "all": [
+      "Popcorn Shrimp",
+      "Build Your Own Fish Tacos",
+      "Hush Puppies",
+      "Lasagna",
+      "Roasted Brussels Sprouts",
+      "Grilled Zucchini",
+      "Garlic Bread"
+     ]
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Flame Grilled Burger Bar",
+      "Thin Cut Fries",
+      "Rotini",
+      "Roasted Broccoli"
+     ],
+     "all": [
+      "Flame Grilled Burger Bar",
+      "Thin Cut Fries",
+      "Caramelized Onions",
+      "Rotini",
+      "Roasted Broccoli",
+      "New York Garlic Bread"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Cavatini with Pork",
+      "Garlic and Herb Breadstick",
+      "Fried Cheese Ravioli",
+      "Taco Bar",
+      "Beef Barbacoa"
+     ],
+     "all": [
+      "Cavatini with Pork",
+      "Garlic and Herb Breadstick",
+      "Fried Cheese Ravioli",
+      "Taco Bar",
+      "Beef Barbacoa",
+      "Corn Taco Shells",
+      "Fresh Pico De Gallo",
+      "Corn"
+     ]
+    },
+    {
+     "name": "Wiley",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "La Fonda Ribs",
+      "Marlow's Esquite Corn",
+      "Spicy Breaded Chicken Breast",
+      "Fried Spicy Battered Cauliflower"
+     ],
+     "all": [
+      "La Fonda Ribs",
+      "Marlow's Esquite Corn",
+      "Spicy Breaded Chicken Breast",
+      "Fried Spicy Battered Cauliflower",
+      "Thin Cut Fries",
+      "Peas"
+     ]
+    },
+    {
+     "name": "Windsor",
+     "status": "open",
+     "start": "10:00",
+     "end": "14:00",
+     "items": [
+      "Chicken Flautas",
+      "Roasted Fajita Vegetables"
+     ],
+     "all": [
+      "Chicken Flautas",
+      "Roasted Fajita Vegetables",
+      "Spanish Rice",
+      "Cortes Cream",
+      "Fresh Pico De Gallo",
+      "Zesty Black Beans"
+     ]
+    },
+    {
+     "name": "1bowl",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Chicken Pesto Pasta Bowl",
+      "Vegetarian Chicken Pesto Pasta Bowl",
+      "Chocolate Peanut Butter Smoothie Bowl",
+      "Yogurt & Fruit Bowl"
+     ],
+     "all": [
+      "Chicken Pesto Pasta Bowl",
+      "Vegetarian Chicken Pesto Pasta Bowl",
+      "Chocolate Peanut Butter Smoothie Bowl",
+      "Yogurt & Fruit Bowl"
+     ]
+    }
+   ]
+  },
+  "dinner-tomorrow": {
+   "meal": "dinner",
+   "when": "tomorrow",
+   "date": "2026-12-08",
+   "title": "Dinner tomorrow, Tue Dec 8",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Build Your Own Fish Tacos",
+      "Breaded Onion Rings",
+      "Lemon Thyme Rosemary Chicken Breast",
+      "Meatless Cavatini"
+     ],
+     "all": [
+      "Build Your Own Fish Tacos",
+      "Breaded Onion Rings",
+      "Lemon Thyme Rosemary Chicken Breast",
+      "Meatless Cavatini",
+      "Rosemary Roasted Potatoes",
+      "Italian Asparagus"
+     ]
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Spicy Breaded Chicken Breast",
+      "Thin Cut Fries",
+      "Rotini",
+      "New York Garlic Bread"
+     ],
+     "all": [
+      "Spicy Breaded Chicken Breast",
+      "Thin Cut Fries",
+      "Rotini",
+      "New York Garlic Bread",
+      "Roasted Broccoli"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Cavatini with Pork",
+      "Garlic and Herb Breadstick",
+      "Fried Cheese Ravioli",
+      "Corn",
+      "Taco Bar",
+      "Beef Barbacoa"
+     ],
+     "all": [
+      "Cavatini with Pork",
+      "Garlic and Herb Breadstick",
+      "Fried Cheese Ravioli",
+      "Corn",
+      "Taco Bar",
+      "Beef Barbacoa",
+      "Corn Taco Shells",
+      "Fresh Pico De Gallo"
+     ]
+    },
+    {
+     "name": "Wiley",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Chorichicken",
+      "Marlow's Esquite Corn",
+      "Chicken and Broccoli Alfredo",
+      "Fried Cheese Ravioli"
+     ],
+     "all": [
+      "Chorichicken",
+      "Marlow's Esquite Corn",
+      "Chicken and Broccoli Alfredo",
+      "Fried Cheese Ravioli",
+      "Garlic Cheddar Biscuit",
+      "Peas"
+     ]
+    },
+    {
+     "name": "Windsor",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Chicken Enchilada",
+      "Roasted Fajita Vegetables"
+     ],
+     "all": [
+      "Chicken Enchilada",
+      "Roasted Fajita Vegetables",
+      "Spanish Rice",
+      "Cortes Cream",
+      "Fresh Pico De Gallo",
+      "Zesty Black Beans"
+     ]
+    },
+    {
+     "name": "1bowl",
+     "status": "open",
+     "start": "17:00",
+     "end": "20:00",
+     "items": [
+      "Chicken Pesto Pasta Bowl",
+      "Vegetarian Chicken Pesto Pasta Bowl",
+      "Chocolate Peanut Butter Smoothie Bowl",
+      "Yogurt & Fruit Bowl"
+     ],
+     "all": [
+      "Chicken Pesto Pasta Bowl",
+      "Vegetarian Chicken Pesto Pasta Bowl",
+      "Chocolate Peanut Butter Smoothie Bowl",
       "Yogurt & Fruit Bowl"
      ]
     }
