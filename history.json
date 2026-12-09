@@ -13,6 +13,10 @@
    "prev": null,
    "last": "2026-12-03"
   },
+  "Alicante Style Chicken": {
+   "prev": null,
+   "last": "2026-12-09"
+  },
   "Apple Special": {
    "prev": null,
    "last": "2026-12-04"
@@ -24,6 +28,10 @@
   "BBQ Chicken Breast": {
    "prev": null,
    "last": "2026-12-03"
+  },
+  "Bacon": {
+   "prev": null,
+   "last": "2026-12-09"
   },
   "Baked Beans": {
    "prev": null,
@@ -42,8 +50,8 @@
    "last": "2026-12-04"
   },
   "Battered Green Beans": {
-   "prev": null,
-   "last": "2026-12-02"
+   "prev": "2026-12-02",
+   "last": "2026-12-09"
   },
   "Beef & Noodles": {
    "prev": null,
@@ -94,12 +102,16 @@
    "last": "2026-12-08"
   },
   "Broccoli Cauliflower Mix": {
-   "prev": null,
-   "last": "2026-12-02"
+   "prev": "2026-12-02",
+   "last": "2026-12-09"
   },
   "Broccoli Florets": {
    "prev": null,
    "last": "2026-12-04"
+  },
+  "Buffalo Chicken Wings": {
+   "prev": null,
+   "last": "2026-12-09"
   },
   "Build Your Own Fish Tacos": {
    "prev": null,
@@ -132,6 +144,10 @@
   "Cavatini with Pork": {
    "prev": null,
    "last": "2026-12-08"
+  },
+  "Charlie's Seasoned Chicken Wings": {
+   "prev": null,
+   "last": "2026-12-09"
   },
   "Charred Green Onions": {
    "prev": null,
@@ -178,12 +194,16 @@
    "last": "2026-12-03"
   },
   "Chicken Flautas": {
-   "prev": null,
-   "last": "2026-12-08"
+   "prev": "2026-12-08",
+   "last": "2026-12-09"
   },
   "Chicken Huli Huli": {
    "prev": null,
    "last": "2026-12-05"
+  },
+  "Chicken Noodle Soup": {
+   "prev": null,
+   "last": "2026-12-09"
   },
   "Chicken Parmigiana": {
    "prev": null,
@@ -216,6 +236,10 @@
   "Chicken for Noodle & Rice Bowls": {
    "prev": null,
    "last": "2026-12-03"
+  },
+  "Chickpea Chole Curry": {
+   "prev": null,
+   "last": "2026-12-09"
   },
   "Chickpea Tikka Masala": {
    "prev": null,
@@ -250,8 +274,8 @@
    "last": "2026-12-05"
   },
   "Cooked Carrots": {
-   "prev": null,
-   "last": "2026-12-04"
+   "prev": "2026-12-04",
+   "last": "2026-12-09"
   },
   "Corn": {
    "prev": "2026-12-04",
@@ -281,6 +305,10 @@
    "prev": null,
    "last": "2026-12-05"
   },
+  "Crema": {
+   "prev": null,
+   "last": "2026-12-09"
+  },
   "Creole Jambalaya": {
    "prev": null,
    "last": "2026-12-04"
@@ -293,9 +321,17 @@
    "prev": null,
    "last": "2026-12-07"
   },
+  "Crispy Korean Chicken": {
+   "prev": null,
+   "last": "2026-12-09"
+  },
+  "Crispy Pork Belly (Chicharron)": {
+   "prev": null,
+   "last": "2026-12-09"
+  },
   "Curried Cauliflower": {
-   "prev": "2026-12-02",
-   "last": "2026-12-07"
+   "prev": "2026-12-07",
+   "last": "2026-12-09"
   },
   "Curry Mayonnaise": {
    "prev": null,
@@ -305,9 +341,17 @@
    "prev": null,
    "last": "2026-12-06"
   },
+  "Diced Jalapeno Peppers": {
+   "prev": null,
+   "last": "2026-12-09"
+  },
   "Diced Onion": {
    "prev": null,
    "last": "2026-12-03"
+  },
+  "Diced Tomatoes": {
+   "prev": null,
+   "last": "2026-12-09"
   },
   "EDC Bowl": {
    "prev": null,
@@ -318,8 +362,8 @@
    "last": "2026-12-02"
   },
   "Fiery Chicken Fingers": {
-   "prev": null,
-   "last": "2026-12-05"
+   "prev": "2026-12-05",
+   "last": "2026-12-09"
   },
   "Fish Squares": {
    "prev": null,
@@ -329,13 +373,21 @@
    "prev": "2026-12-07",
    "last": "2026-12-08"
   },
-  "Flame Roasted Sweet Potatoes": {
+  "Flame Grilled Chicken Burger": {
    "prev": null,
-   "last": "2026-12-04"
+   "last": "2026-12-09"
+  },
+  "Flame Roasted Sweet Potatoes": {
+   "prev": "2026-12-04",
+   "last": "2026-12-09"
   },
   "Four Cheese Pasta": {
    "prev": null,
    "last": "2026-12-02"
+  },
+  "French Fried Mushrooms": {
+   "prev": null,
+   "last": "2026-12-09"
   },
   "French Toast Sticks": {
    "prev": "2026-12-05",
@@ -344,6 +396,10 @@
   "Fresh Pico De Gallo": {
    "prev": null,
    "last": "2026-12-08"
+  },
+  "Fried Cheese Curds": {
+   "prev": null,
+   "last": "2026-12-09"
   },
   "Fried Cheese Ravioli": {
    "prev": "2026-12-05",
@@ -402,16 +458,16 @@
    "last": "2026-12-03"
   },
   "Garlic Roasted Green Beans": {
-   "prev": "2026-12-02",
-   "last": "2026-12-05"
+   "prev": "2026-12-05",
+   "last": "2026-12-09"
   },
   "Garlic Smashed Yukon Potatoes": {
    "prev": "2026-12-02",
    "last": "2026-12-04"
   },
   "Garlic and Herb Breadstick": {
-   "prev": "2026-12-06",
-   "last": "2026-12-08"
+   "prev": "2026-12-08",
+   "last": "2026-12-09"
   },
   "General Tso Chicken": {
    "prev": null,
@@ -426,8 +482,8 @@
    "last": "2026-12-07"
   },
   "Grilled Cheese": {
-   "prev": "2026-12-02",
-   "last": "2026-12-04"
+   "prev": "2026-12-04",
+   "last": "2026-12-09"
   },
   "Grilled Ham and Cheese": {
    "prev": null,
@@ -445,6 +501,10 @@
    "prev": null,
    "last": "2026-12-08"
   },
+  "Halal Beef Patty": {
+   "prev": null,
+   "last": "2026-12-09"
+  },
   "Hamburger": {
    "prev": "2026-12-03",
    "last": "2026-12-07"
@@ -457,13 +517,29 @@
    "prev": null,
    "last": "2026-12-05"
   },
+  "Hibachi Chicken & Noodle Bowl": {
+   "prev": null,
+   "last": "2026-12-09"
+  },
   "Honey": {
    "prev": null,
    "last": "2026-12-04"
   },
+  "Honey BBQ Chicken Wings": {
+   "prev": null,
+   "last": "2026-12-09"
+  },
   "Hush Puppies": {
    "prev": "2026-12-04",
    "last": "2026-12-08"
+  },
+  "Indian Butter Chicken": {
+   "prev": null,
+   "last": "2026-12-09"
+  },
+  "Indiana Coleslaw": {
+   "prev": null,
+   "last": "2026-12-09"
   },
   "Israeli Couscous": {
    "prev": "2026-12-03",
@@ -541,6 +617,10 @@
    "prev": null,
    "last": "2026-12-02"
   },
+  "Loaded Whipped Potatoes": {
+   "prev": null,
+   "last": "2026-12-09"
+  },
   "Make Your Own Korean Pork Tacos": {
    "prev": null,
    "last": "2026-12-07"
@@ -605,6 +685,10 @@
    "prev": null,
    "last": "2026-12-04"
   },
+  "Oven Roasted Herb Potatoes": {
+   "prev": null,
+   "last": "2026-12-09"
+  },
   "Paneer Curry": {
    "prev": null,
    "last": "2026-12-02"
@@ -634,8 +718,8 @@
    "last": "2026-12-07"
   },
   "Pesto Tortellini": {
-   "prev": null,
-   "last": "2026-12-05"
+   "prev": "2026-12-05",
+   "last": "2026-12-09"
   },
   "Philly Cheesesteak Bar": {
    "prev": null,
@@ -657,9 +741,13 @@
    "prev": null,
    "last": "2026-12-08"
   },
-  "Pork Potstickers": {
+  "Pork Carnitas": {
    "prev": null,
-   "last": "2026-12-02"
+   "last": "2026-12-09"
+  },
+  "Pork Potstickers": {
+   "prev": "2026-12-02",
+   "last": "2026-12-09"
   },
   "Pork loin": {
    "prev": null,
@@ -686,8 +774,8 @@
    "last": "2026-12-07"
   },
   "Rachel's Refried Beans": {
-   "prev": "2026-12-02",
-   "last": "2026-12-04"
+   "prev": "2026-12-04",
+   "last": "2026-12-09"
   },
   "Rigatoni": {
    "prev": null,
@@ -698,8 +786,8 @@
    "last": "2026-12-03"
   },
   "Roasted Broccoli": {
-   "prev": "2026-12-05",
-   "last": "2026-12-08"
+   "prev": "2026-12-08",
+   "last": "2026-12-09"
   },
   "Roasted Broccolini": {
    "prev": null,
@@ -817,6 +905,10 @@
    "prev": null,
    "last": "2026-12-07"
   },
+  "Smoked Pork Chop": {
+   "prev": null,
+   "last": "2026-12-09"
+  },
   "Smokey Links": {
    "prev": null,
    "last": "2026-12-05"
@@ -849,9 +941,17 @@
    "prev": null,
    "last": "2026-12-03"
   },
+  "Steakhouse Pork Chop": {
+   "prev": null,
+   "last": "2026-12-09"
+  },
   "Steamed Edamame": {
    "prev": null,
    "last": "2026-12-03"
+  },
+  "Strawberry Banana Smoothie Bowl": {
+   "prev": null,
+   "last": "2026-12-09"
   },
   "Super Beef Hot Dog": {
    "prev": null,
@@ -874,12 +974,16 @@
    "last": "2026-12-04"
   },
   "Sweet Potato Wedge Fries": {
-   "prev": null,
-   "last": "2026-12-02"
+   "prev": "2026-12-02",
+   "last": "2026-12-09"
   },
   "Sweet Yeasty Rolls": {
    "prev": null,
    "last": "2026-12-02"
+  },
+  "Sweet and Spicy Pork Tenderloin": {
+   "prev": null,
+   "last": "2026-12-09"
   },
   "Swiss Cheese": {
    "prev": null,
@@ -894,8 +998,8 @@
    "last": "2026-12-06"
   },
   "Tandoori Naan": {
-   "prev": "2026-12-03",
-   "last": "2026-12-07"
+   "prev": "2026-12-07",
+   "last": "2026-12-09"
   },
   "Tempura Chicken": {
    "prev": null,
@@ -922,8 +1026,8 @@
    "last": "2026-12-04"
   },
   "Tomato Bisque Soup": {
-   "prev": null,
-   "last": "2026-12-04"
+   "prev": "2026-12-04",
+   "last": "2026-12-09"
   },
   "Tri Tip Garlic Herb Steak": {
    "prev": null,
@@ -957,6 +1061,10 @@
    "prev": "2026-12-03",
    "last": "2026-12-04"
   },
+  "Vegetable Tikkis": {
+   "prev": null,
+   "last": "2026-12-09"
+  },
   "Vegetarian Chicken Alfredo Bowl": {
    "prev": null,
    "last": "2026-12-03"
@@ -968,6 +1076,10 @@
   "Vegetarian Chicken and Waffle Bowl": {
    "prev": null,
    "last": "2026-12-05"
+  },
+  "Vegetarian Hibachi Chicken & Noodle Bowl": {
+   "prev": null,
+   "last": "2026-12-09"
   },
   "Vegetarian Potato Soup": {
    "prev": null,
@@ -1010,12 +1122,16 @@
    "last": "2026-12-04"
   },
   "Yogurt & Fruit Bowl": {
-   "prev": "2026-12-07",
-   "last": "2026-12-08"
+   "prev": "2026-12-08",
+   "last": "2026-12-09"
+  },
+  "Yucatan Pickled Onions": {
+   "prev": null,
+   "last": "2026-12-09"
   },
   "Zesty Black Beans": {
-   "prev": null,
-   "last": "2026-12-08"
+   "prev": "2026-12-08",
+   "last": "2026-12-09"
   }
  }
 }
