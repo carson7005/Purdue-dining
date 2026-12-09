@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T02:15-05:00",
+ "generated": "2026-12-08T20:22-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
@@ -14,13 +14,13 @@
      "end": "14:00",
      "items": [
       "Popcorn Shrimp",
-      "Build Your Own Fish Tacos",
+      "Build Your Own Shrimp Tacos",
       "Lasagna",
       "Roasted Brussels Sprouts"
      ],
      "all": [
       "Popcorn Shrimp",
-      "Build Your Own Fish Tacos",
+      "Build Your Own Shrimp Tacos",
       "Hush Puppies",
       "Lasagna",
       "Roasted Brussels Sprouts",
@@ -68,7 +68,7 @@
       "Beef Barbacoa",
       "Corn Taco Shells",
       "Fresh Pico De Gallo",
-      "Corn"
+      "Santa Fe Corn"
      ]
     },
     {
@@ -80,13 +80,12 @@
       "La Fonda Ribs",
       "Marlow's Esquite Corn",
       "Spicy Breaded Chicken Breast",
-      "Fried Spicy Battered Cauliflower"
+      "Thin Cut Fries"
      ],
      "all": [
       "La Fonda Ribs",
       "Marlow's Esquite Corn",
       "Spicy Breaded Chicken Breast",
-      "Fried Spicy Battered Cauliflower",
       "Thin Cut Fries",
       "Peas"
      ]
@@ -162,12 +161,13 @@
      "end": "21:00",
      "items": [
       "Spicy Breaded Chicken Breast",
-      "Thin Cut Fries",
+      "Korean Pulled Pork",
       "Rotini",
       "New York Garlic Bread"
      ],
      "all": [
       "Spicy Breaded Chicken Breast",
+      "Korean Pulled Pork",
       "Thin Cut Fries",
       "Rotini",
       "New York Garlic Bread",
@@ -180,20 +180,17 @@
      "start": "17:00",
      "end": "21:00",
      "items": [
-      "Cavatini with Pork",
       "Garlic and Herb Breadstick",
-      "Fried Cheese Ravioli",
-      "Corn",
+      "Santa Fe Corn",
+      "Rotini",
       "Taco Bar",
-      "Beef Barbacoa"
+      "Corn Taco Shells"
      ],
      "all": [
-      "Cavatini with Pork",
       "Garlic and Herb Breadstick",
-      "Fried Cheese Ravioli",
-      "Corn",
+      "Santa Fe Corn",
+      "Rotini",
       "Taco Bar",
-      "Beef Barbacoa",
       "Corn Taco Shells",
       "Fresh Pico De Gallo"
      ]
@@ -215,7 +212,7 @@
       "Chicken and Broccoli Alfredo",
       "Fried Cheese Ravioli",
       "Garlic Cheddar Biscuit",
-      "Peas"
+      "Mixed Vegetables"
      ]
     },
     {
@@ -289,12 +286,13 @@
      "start": "11:00",
      "end": "14:00",
      "items": [
+      "Fiery Chicken Fingers",
       "French Fried Mushrooms",
-      "Fried Cheese Curds",
       "Chicken Flautas",
       "Crema"
      ],
      "all": [
+      "Fiery Chicken Fingers",
       "French Fried Mushrooms",
       "Fried Cheese Curds",
       "Battered Green Beans",
@@ -326,7 +324,7 @@
       "Cooked Carrots",
       "Grilled Cheese",
       "Chicken Noodle Soup",
-      "Cream of Tomato Soup"
+      "Tomato Bisque Soup"
      ]
     },
     {
@@ -455,7 +453,7 @@
       "Cooked Carrots",
       "Grilled Cheese",
       "Chicken Noodle Soup",
-      "Cream of Tomato Soup"
+      "Tomato Bisque Soup"
      ]
     },
     {
