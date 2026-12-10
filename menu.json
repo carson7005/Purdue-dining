@@ -1,269 +1,11 @@
 {
- "generated": "2026-12-09T01:03-05:00",
+ "generated": "2026-12-10T00:51-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
    "when": "today",
-   "date": "2026-12-09",
-   "title": "Lunch today, Wed Dec 9",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Smoked Pork Chop",
-      "Oven Roasted Herb Potatoes",
-      "Indian Butter Chicken",
-      "Chickpea Chole Curry"
-     ],
-     "all": [
-      "Smoked Pork Chop",
-      "Oven Roasted Herb Potatoes",
-      "Indian Butter Chicken",
-      "Chickpea Chole Curry",
-      "Tandoori Naan",
-      "Curried Cauliflower",
-      "Vegetable Tikkis"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Fiery Chicken Fingers",
-      "French Fried Mushrooms",
-      "Chicken Flautas",
-      "Crema"
-     ],
-     "all": [
-      "Fiery Chicken Fingers",
-      "French Fried Mushrooms",
-      "Fried Cheese Curds",
-      "Battered Green Beans",
-      "Chicken Flautas",
-      "Crema",
-      "Diced Jalapeno Peppers",
-      "Diced Tomatoes",
-      "Zesty Black Beans"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Pesto Tortellini",
-      "Garlic and Herb Breadstick",
-      "Alicante Style Chicken",
-      "Oven Roasted Herb Potatoes",
-      "Grilled Cheese",
-      "Chicken Noodle Soup"
-     ],
-     "all": [
-      "Pesto Tortellini",
-      "Garlic and Herb Breadstick",
-      "Alicante Style Chicken",
-      "Oven Roasted Herb Potatoes",
-      "Cooked Carrots",
-      "Grilled Cheese",
-      "Chicken Noodle Soup",
-      "Tomato Bisque Soup"
-     ]
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Crispy Pork Belly (Chicharron)",
-      "Rachel's Refried Beans",
-      "Crispy Korean Chicken",
-      "Pork Potstickers"
-     ],
-     "all": [
-      "Crispy Pork Belly (Chicharron)",
-      "Rachel's Refried Beans",
-      "Yucatan Pickled Onions",
-      "Crispy Korean Chicken",
-      "Pork Potstickers",
-      "Roasted Broccoli"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "open",
-     "start": "10:00",
-     "end": "14:00",
-     "items": [
-      "Halal Beef Patty",
-      "Flame Grilled Chicken Burger"
-     ],
-     "all": [
-      "Halal Beef Patty",
-      "Flame Grilled Chicken Burger",
-      "Bacon",
-      "Broccoli Cauliflower Mix"
-     ]
-    },
-    {
-     "name": "1bowl",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Hibachi Chicken & Noodle Bowl",
-      "Vegetarian Hibachi Chicken & Noodle Bowl",
-      "Strawberry Banana Smoothie Bowl",
-      "Yogurt & Fruit Bowl"
-     ],
-     "all": [
-      "Hibachi Chicken & Noodle Bowl",
-      "Vegetarian Hibachi Chicken & Noodle Bowl",
-      "Strawberry Banana Smoothie Bowl",
-      "Yogurt & Fruit Bowl"
-     ]
-    }
-   ]
-  },
-  "dinner-today": {
-   "meal": "dinner",
-   "when": "today",
-   "date": "2026-12-09",
-   "title": "Dinner today, Wed Dec 9",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Sweet and Spicy Pork Tenderloin",
-      "Sweet Potato Wedge Fries",
-      "Indian Butter Chicken",
-      "Chickpea Chole Curry"
-     ],
-     "all": [
-      "Sweet and Spicy Pork Tenderloin",
-      "Sweet Potato Wedge Fries",
-      "Indian Butter Chicken",
-      "Chickpea Chole Curry",
-      "Tandoori Naan",
-      "Curried Cauliflower",
-      "Vegetable Tikkis"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Buffalo Chicken Wings",
-      "Honey BBQ Chicken Wings",
-      "Chicken Flautas",
-      "Crema"
-     ],
-     "all": [
-      "Buffalo Chicken Wings",
-      "Honey BBQ Chicken Wings",
-      "Charlie's Seasoned Chicken Wings",
-      "Chicken Flautas",
-      "Crema",
-      "Diced Jalapeno Peppers",
-      "Diced Tomatoes",
-      "Zesty Black Beans"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Pesto Tortellini",
-      "Garlic and Herb Breadstick",
-      "Alicante Style Chicken",
-      "Oven Roasted Herb Potatoes",
-      "Grilled Cheese",
-      "Chicken Noodle Soup"
-     ],
-     "all": [
-      "Pesto Tortellini",
-      "Garlic and Herb Breadstick",
-      "Alicante Style Chicken",
-      "Oven Roasted Herb Potatoes",
-      "Cooked Carrots",
-      "Grilled Cheese",
-      "Chicken Noodle Soup",
-      "Tomato Bisque Soup"
-     ]
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Pork Carnitas",
-      "Rachel's Refried Beans",
-      "Loaded Whipped Potatoes",
-      "Garlic Roasted Green Beans"
-     ],
-     "all": [
-      "Pork Carnitas",
-      "Rachel's Refried Beans",
-      "Yucatan Pickled Onions",
-      "Loaded Whipped Potatoes",
-      "Garlic Roasted Green Beans"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Steakhouse Pork Chop",
-      "Flame Roasted Sweet Potatoes"
-     ],
-     "all": [
-      "Steakhouse Pork Chop",
-      "Flame Roasted Sweet Potatoes",
-      "Indiana Coleslaw",
-      "Broccoli Cauliflower Mix"
-     ]
-    },
-    {
-     "name": "1bowl",
-     "status": "open",
-     "start": "17:00",
-     "end": "20:00",
-     "items": [
-      "Hibachi Chicken & Noodle Bowl",
-      "Vegetarian Hibachi Chicken & Noodle Bowl",
-      "Strawberry Banana Smoothie Bowl",
-      "Yogurt & Fruit Bowl"
-     ],
-     "all": [
-      "Hibachi Chicken & Noodle Bowl",
-      "Vegetarian Hibachi Chicken & Noodle Bowl",
-      "Strawberry Banana Smoothie Bowl",
-      "Yogurt & Fruit Bowl"
-     ]
-    }
-   ]
-  },
-  "lunch-tomorrow": {
-   "meal": "lunch",
-   "when": "tomorrow",
    "date": "2026-12-10",
-   "title": "Lunch tomorrow, Thu Dec 10",
+   "title": "Lunch today, Thu Dec 10",
    "courts": [
     {
      "name": "Earhart",
@@ -386,11 +128,11 @@
     }
    ]
   },
-  "dinner-tomorrow": {
+  "dinner-today": {
    "meal": "dinner",
-   "when": "tomorrow",
+   "when": "today",
    "date": "2026-12-10",
-   "title": "Dinner tomorrow, Thu Dec 10",
+   "title": "Dinner today, Thu Dec 10",
    "courts": [
     {
      "name": "Earhart",
@@ -471,14 +213,14 @@
       "Edamame",
       "Marinated Tuna for Poke",
       "Sushi Rice",
-      "Sliced Pickled Pink Ginger",
+      "Pickled Pink Ginger",
       "Wasabi Paste",
       "Kibbled Nori",
       "Pickled Watermelon Radish",
       "Matchstick Carrots",
       "Cucumbers",
       "Diced Avocado",
-      "Blackened Sesame Seed Spice",
+      "Blackened Sesame Seeds",
       "Sesame Seeds",
       "Beef Short Ribs Korean BBQ (Galbi)",
       "Stir Fry Zucchini (Hobak Bokkeum)"
@@ -515,6 +257,221 @@
       "Boiler Bowl",
       "Vegetarian Boiler Bowl",
       "Fruit Punch Smoothie Bowl",
+      "Yogurt & Fruit Bowl"
+     ]
+    }
+   ]
+  },
+  "lunch-tomorrow": {
+   "meal": "lunch",
+   "when": "tomorrow",
+   "date": "2026-12-11",
+   "title": "Lunch tomorrow, Fri Dec 11",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Honey Garlic Chicken Breast",
+      "Crinkle Cut Fries",
+      "Burrito Bowl"
+     ],
+     "all": [
+      "Honey Garlic Chicken Breast",
+      "Crinkle Cut Fries",
+      "Burrito Bowl"
+     ]
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Panko Breaded Fish",
+      "Thin Cut Fries",
+      "Cavatappi Macaroni and Beer Cheese",
+      "Mini Roasted Peppers"
+     ],
+     "all": [
+      "Panko Breaded Fish",
+      "Thin Cut Fries",
+      "Indiana Coleslaw",
+      "Cavatappi Macaroni and Beer Cheese",
+      "Mini Roasted Peppers",
+      "Grilled Jalapeno"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Wiley",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Shrimp Fajitas",
+      "Rudy's Spanish Rice",
+      "Chicken Piccata",
+      "Mushroom and Asparagus Risotto"
+     ],
+     "all": [
+      "Shrimp Fajitas",
+      "Rudy's Spanish Rice",
+      "Seasoned Fried Potatoes",
+      "Chicken Piccata",
+      "Mushroom and Asparagus Risotto",
+      "Roasted Broccoli"
+     ]
+    },
+    {
+     "name": "Windsor",
+     "status": "open",
+     "start": "10:00",
+     "end": "14:00",
+     "items": [
+      "Halal Beef Patty",
+      "Fish Square"
+     ],
+     "all": [
+      "Halal Beef Patty",
+      "Fish Square",
+      "Mac & Cheese with Shells",
+      "Thin Cut Fries",
+      "California Vegetables"
+     ]
+    },
+    {
+     "name": "1bowl",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Indian Butter Chicken Bowl",
+      "Indian Butter Chickpea Bowl",
+      "Strawberry Peach Sunrise Smoothie Bowl",
+      "Yogurt & Fruit Bowl"
+     ],
+     "all": [
+      "Indian Butter Chicken Bowl",
+      "Indian Butter Chickpea Bowl",
+      "Strawberry Peach Sunrise Smoothie Bowl",
+      "Yogurt & Fruit Bowl"
+     ]
+    }
+   ]
+  },
+  "dinner-tomorrow": {
+   "meal": "dinner",
+   "when": "tomorrow",
+   "date": "2026-12-11",
+   "title": "Dinner tomorrow, Fri Dec 11",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Honey Garlic Chicken Breast",
+      "Seasoned Curly Fries",
+      "Burrito Bowl"
+     ],
+     "all": [
+      "Honey Garlic Chicken Breast",
+      "Seasoned Curly Fries",
+      "Burrito Bowl"
+     ]
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Panko Breaded Fish",
+      "Thin Cut Fries",
+      "Smoked Pork Chop",
+      "Cavatappi Macaroni and Beer Cheese"
+     ],
+     "all": [
+      "Panko Breaded Fish",
+      "Thin Cut Fries",
+      "Indiana Coleslaw",
+      "Smoked Pork Chop",
+      "Cavatappi Macaroni and Beer Cheese",
+      "Corn Casserole",
+      "Roasted Brussels Sprouts"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "open",
+     "start": "16:00",
+     "end": "21:00",
+     "items": [
+      "Rotini",
+      "Garlic and Herb Breadstick",
+      "Vegetarian Chicken Nugget",
+      "Macaroni & Cheese",
+      "Country Fried Steak",
+      "Whipped Potatoes"
+     ],
+     "all": [
+      "Rotini",
+      "Garlic and Herb Breadstick",
+      "Whole Green Beans",
+      "Vegetarian Chicken Nugget",
+      "Macaroni & Cheese",
+      "Country Fried Steak",
+      "Whipped Potatoes"
+     ]
+    },
+    {
+     "name": "Wiley",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Fried Pollock Bites",
+      "Salad Mexican (Ensalada)",
+      "Country Fried Steak",
+      "Ranch Pasta Salad"
+     ],
+     "all": [
+      "Fried Pollock Bites",
+      "Salad Mexican (Ensalada)",
+      "Country Fried Steak",
+      "Ranch Pasta Salad",
+      "Loaded Whipped Potatoes",
+      "Roasted Broccoli"
+     ]
+    },
+    {
+     "name": "Windsor",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "1bowl",
+     "status": "open",
+     "start": "17:00",
+     "end": "20:00",
+     "items": [
+      "Indian Butter Chicken Bowl",
+      "Indian Butter Chickpea Bowl",
+      "Strawberry Peach Sunrise Smoothie Bowl",
+      "Yogurt & Fruit Bowl"
+     ],
+     "all": [
+      "Indian Butter Chicken Bowl",
+      "Indian Butter Chickpea Bowl",
+      "Strawberry Peach Sunrise Smoothie Bowl",
       "Yogurt & Fruit Bowl"
      ]
     }
