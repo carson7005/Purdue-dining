@@ -1,272 +1,11 @@
 {
- "generated": "2026-12-10T04:55-05:00",
+ "generated": "2026-12-11T02:43-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
    "when": "today",
-   "date": "2026-12-10",
-   "title": "Lunch today, Thu Dec 10",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Grilled Cheese",
-      "Chunky Tomato Basil Soup",
-      "Roasted Albuquerque Chicken Breast",
-      "Vegan Spicy Red Beans and Rice"
-     ],
-     "all": [
-      "Grilled Cheese",
-      "Chunky Tomato Basil Soup",
-      "Fried Cheese Curds",
-      "Roasted Albuquerque Chicken Breast",
-      "Vegan Spicy Red Beans and Rice",
-      "Southern Collard Greens",
-      "Roasted Garlic Herb Fingerling Potatoes",
-      "Grilled Zucchini",
-      "Cornbread"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "BoilerQ Signature Pulled Pork",
-      "Fried Pickles",
-      "Pesto Firebraised Chicken",
-      "Vegan Lentil and Mushroom Stew"
-     ],
-     "all": [
-      "BoilerQ Signature Pulled Pork",
-      "Fried Pickles",
-      "Pesto Firebraised Chicken",
-      "Vegan Lentil and Mushroom Stew",
-      "Roasted Red Potatoes",
-      "Israeli Couscous",
-      "Peas",
-      "Gratin Tomatoes"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Rotini",
-      "Texas Toast Garlic Bread",
-      "GF Eggplant Tofu Stir Fry",
-      "Whole Green Beans",
-      "Lasagna"
-     ],
-     "all": [
-      "Rotini",
-      "Texas Toast Garlic Bread",
-      "GF Eggplant Tofu Stir Fry",
-      "Whole Green Beans",
-      "Lasagna"
-     ]
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Cheese Flautas",
-      "Rachel's Refried Beans",
-      "Smoked Baby Back Ribs",
-      "Creamy Coleslaw"
-     ],
-     "all": [
-      "Cheese Flautas",
-      "Rachel's Refried Beans",
-      "Smoked Baby Back Ribs",
-      "Creamy Coleslaw",
-      "Seasoned Curly Fries",
-      "Mixed Vegetables"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "open",
-     "start": "10:00",
-     "end": "14:00",
-     "items": [
-      "Gochujang Chicken",
-      "Vinegar Coleslaw"
-     ],
-     "all": [
-      "Gochujang Chicken",
-      "Vinegar Coleslaw",
-      "Cheddar Jalapeno Potato Nugget",
-      "Whole Green Beans"
-     ]
-    },
-    {
-     "name": "1bowl",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Boiler Bowl",
-      "Vegetarian Boiler Bowl",
-      "Fruit Punch Smoothie Bowl",
-      "Yogurt & Fruit Bowl"
-     ],
-     "all": [
-      "Boiler Bowl",
-      "Vegetarian Boiler Bowl",
-      "Fruit Punch Smoothie Bowl",
-      "Yogurt & Fruit Bowl"
-     ]
-    }
-   ]
-  },
-  "dinner-today": {
-   "meal": "dinner",
-   "when": "today",
-   "date": "2026-12-10",
-   "title": "Dinner today, Thu Dec 10",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Grilled Cheese",
-      "Chunky Tomato Basil Soup",
-      "Baby Back Ribs",
-      "Vegan Spicy Red Beans and Rice"
-     ],
-     "all": [
-      "Grilled Cheese",
-      "Chunky Tomato Basil Soup",
-      "Fried Cheese Curds",
-      "Baby Back Ribs",
-      "Vegan Spicy Red Beans and Rice",
-      "Oven Roasted Red Potatoes",
-      "Roasted Broccoli",
-      "Cornbread"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "BoilerQ Signature Pulled Pork",
-      "Fried Pickles",
-      "Vegan Lentil and Mushroom Stew",
-      "Hannah's Hungarian Goulash"
-     ],
-     "all": [
-      "BoilerQ Signature Pulled Pork",
-      "Fried Pickles",
-      "Vegan Lentil and Mushroom Stew",
-      "Hannah's Hungarian Goulash",
-      "Gratin Tomatoes",
-      "Israeli Couscous",
-      "Peas"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Rotini",
-      "Texas Toast Garlic Bread",
-      "GF Eggplant Tofu Stir Fry",
-      "Lasagna"
-     ],
-     "all": [
-      "Rotini",
-      "Texas Toast Garlic Bread",
-      "Whole Green Beans",
-      "GF Eggplant Tofu Stir Fry",
-      "Lasagna"
-     ]
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Tail-Off Shrimp",
-      "Tofu",
-      "Beef Short Ribs Korean BBQ (Galbi)",
-      "Stir Fry Zucchini (Hobak Bokkeum)"
-     ],
-     "all": [
-      "Tail-Off Shrimp",
-      "Tofu",
-      "Edamame",
-      "Marinated Tuna for Poke",
-      "Sushi Rice",
-      "Pickled Pink Ginger",
-      "Wasabi Paste",
-      "Kibbled Nori",
-      "Pickled Watermelon Radish",
-      "Matchstick Carrots",
-      "Cucumbers",
-      "Diced Avocado",
-      "Blackened Sesame Seeds",
-      "Sesame Seeds",
-      "Beef Short Ribs Korean BBQ (Galbi)",
-      "Stir Fry Zucchini (Hobak Bokkeum)"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Gochujang Chicken",
-      "Vinegar Coleslaw"
-     ],
-     "all": [
-      "Gochujang Chicken",
-      "Vinegar Coleslaw",
-      "Cheddar Jalapeno Potato Nugget",
-      "Whole Green Beans"
-     ]
-    },
-    {
-     "name": "1bowl",
-     "status": "open",
-     "start": "17:00",
-     "end": "20:00",
-     "items": [
-      "Boiler Bowl",
-      "Vegetarian Boiler Bowl",
-      "Fruit Punch Smoothie Bowl",
-      "Yogurt & Fruit Bowl"
-     ],
-     "all": [
-      "Boiler Bowl",
-      "Vegetarian Boiler Bowl",
-      "Fruit Punch Smoothie Bowl",
-      "Yogurt & Fruit Bowl"
-     ]
-    }
-   ]
-  },
-  "lunch-tomorrow": {
-   "meal": "lunch",
-   "when": "tomorrow",
    "date": "2026-12-11",
-   "title": "Lunch tomorrow, Fri Dec 11",
+   "title": "Lunch today, Fri Dec 11",
    "courts": [
     {
      "name": "Earhart",
@@ -366,11 +105,11 @@
     }
    ]
   },
-  "dinner-tomorrow": {
+  "dinner-today": {
    "meal": "dinner",
-   "when": "tomorrow",
+   "when": "today",
    "date": "2026-12-11",
-   "title": "Dinner tomorrow, Fri Dec 11",
+   "title": "Dinner today, Fri Dec 11",
    "courts": [
     {
      "name": "Earhart",
@@ -472,6 +211,193 @@
       "Indian Butter Chicken Bowl",
       "Indian Butter Chickpea Bowl",
       "Strawberry Peach Sunrise Smoothie Bowl",
+      "Yogurt & Fruit Bowl"
+     ]
+    }
+   ]
+  },
+  "lunch-tomorrow": {
+   "meal": "lunch",
+   "when": "tomorrow",
+   "date": "2026-12-12",
+   "title": "Lunch tomorrow, Sat Dec 12",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Austin Blues Pulled Pork",
+      "Creamy Coleslaw",
+      "EDC Bowl",
+      "Eggplant Tofu Stir Fry"
+     ],
+     "all": [
+      "Austin Blues Pulled Pork",
+      "Creamy Coleslaw",
+      "Sliced Red Onions",
+      "Fried Pickles",
+      "EDC Bowl",
+      "Eggplant Tofu Stir Fry"
+     ]
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Scrambled Eggs",
+      "Hard Cooked Eggs",
+      "Country Fried Steak",
+      "Whipped Potatoes"
+     ],
+     "all": [
+      "Scrambled Eggs",
+      "Hard Cooked Eggs",
+      "Potato Gems",
+      "Texas Toast French Toast",
+      "Powdered Sugar",
+      "Smokey Links",
+      "Country Fried Steak",
+      "Whipped Potatoes",
+      "Corn",
+      "Roasted Broccolini",
+      "Baked Beans"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Wiley",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Carne Adobada",
+      "Roasted Cajun Chicken Drumsticks",
+      "Macaroni & Cheese"
+     ],
+     "all": [
+      "Carne Adobada",
+      "Roasted Cajun Chicken Drumsticks",
+      "Macaroni & Cheese",
+      "Thin Cut Fries",
+      "Creamy Coleslaw",
+      "California Vegetables"
+     ]
+    },
+    {
+     "name": "Windsor",
+     "status": "open",
+     "start": "14:00",
+     "end": "17:00",
+     "items": [
+      "Popcorn Chicken",
+      "Black Bean Vegetable Fajitas"
+     ],
+     "all": [
+      "Popcorn Chicken",
+      "Black Bean Vegetable Fajitas",
+      "Hash Brown",
+      "Street Corn Queso Cheese",
+      "Chopped Green Onions",
+      "Waffle Brinner Bar"
+     ]
+    },
+    {
+     "name": "1bowl",
+     "status": "closed",
+     "items": []
+    }
+   ]
+  },
+  "dinner-tomorrow": {
+   "meal": "dinner",
+   "when": "tomorrow",
+   "date": "2026-12-12",
+   "title": "Dinner tomorrow, Sat Dec 12",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Philly Steak",
+      "Sliced Red Onions",
+      "EDC Bowl",
+      "Eggplant Tofu Stir Fry"
+     ],
+     "all": [
+      "Philly Steak",
+      "Sliced Red Onions",
+      "Creamy Coleslaw",
+      "Crinkle Cut Fries",
+      "EDC Bowl",
+      "Eggplant Tofu Stir Fry"
+     ]
+    },
+    {
+     "name": "Ford",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Wiley",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Carne Adobada",
+      "Rachel's Refried Beans",
+      "Breaded Chicken Strips",
+      "Thin Cut Fries"
+     ],
+     "all": [
+      "Carne Adobada",
+      "Rachel's Refried Beans",
+      "Breaded Chicken Strips",
+      "Thin Cut Fries",
+      "Garlic Roasted Green Beans"
+     ]
+    },
+    {
+     "name": "Windsor",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Popcorn Chicken",
+      "Black Bean Vegetable Fajitas"
+     ],
+     "all": [
+      "Popcorn Chicken",
+      "Black Bean Vegetable Fajitas",
+      "Hash Brown",
+      "Street Corn Queso Cheese",
+      "Green Onion",
+      "Waffle Brinner Bar"
+     ]
+    },
+    {
+     "name": "1bowl",
+     "status": "open",
+     "start": "17:00",
+     "end": "20:00",
+     "items": [
+      "Yogurt & Fruit Bowl"
+     ],
+     "all": [
       "Yogurt & Fruit Bowl"
      ]
     }
