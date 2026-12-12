@@ -1,226 +1,11 @@
 {
- "generated": "2026-12-11T06:06-05:00",
+ "generated": "2026-12-12T02:47-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
    "when": "today",
-   "date": "2026-12-11",
-   "title": "Lunch today, Fri Dec 11",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Honey Garlic Chicken Breast",
-      "Crinkle Cut Fries",
-      "Burrito Bowl"
-     ],
-     "all": [
-      "Honey Garlic Chicken Breast",
-      "Crinkle Cut Fries",
-      "Burrito Bowl"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Panko Breaded Fish",
-      "Thin Cut Fries",
-      "Cavatappi Macaroni and Beer Cheese",
-      "Mini Roasted Peppers"
-     ],
-     "all": [
-      "Panko Breaded Fish",
-      "Thin Cut Fries",
-      "Indiana Coleslaw",
-      "Cavatappi Macaroni and Beer Cheese",
-      "Mini Roasted Peppers",
-      "Grilled Jalapeno"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "closed",
-     "items": []
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Shrimp Fajitas",
-      "Rudy's Spanish Rice",
-      "Chicken Piccata",
-      "Mushroom and Asparagus Risotto"
-     ],
-     "all": [
-      "Shrimp Fajitas",
-      "Rudy's Spanish Rice",
-      "Seasoned Fried Potatoes",
-      "Chicken Piccata",
-      "Mushroom and Asparagus Risotto",
-      "Roasted Broccoli"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "open",
-     "start": "10:00",
-     "end": "14:00",
-     "items": [
-      "Halal Beef Patty",
-      "Fish Square"
-     ],
-     "all": [
-      "Halal Beef Patty",
-      "Fish Square",
-      "Mac & Cheese with Shells",
-      "Thin Cut Fries",
-      "California Vegetables"
-     ]
-    },
-    {
-     "name": "1bowl",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Indian Butter Chicken Bowl",
-      "Indian Butter Chickpea Bowl",
-      "Strawberry Peach Sunrise Smoothie Bowl",
-      "Yogurt & Fruit Bowl"
-     ],
-     "all": [
-      "Indian Butter Chicken Bowl",
-      "Indian Butter Chickpea Bowl",
-      "Strawberry Peach Sunrise Smoothie Bowl",
-      "Yogurt & Fruit Bowl"
-     ]
-    }
-   ]
-  },
-  "dinner-today": {
-   "meal": "dinner",
-   "when": "today",
-   "date": "2026-12-11",
-   "title": "Dinner today, Fri Dec 11",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Honey Garlic Chicken Breast",
-      "Seasoned Curly Fries",
-      "Burrito Bowl"
-     ],
-     "all": [
-      "Honey Garlic Chicken Breast",
-      "Seasoned Curly Fries",
-      "Burrito Bowl"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Panko Breaded Fish",
-      "Thin Cut Fries",
-      "Smoked Pork Chop",
-      "Cavatappi Macaroni and Beer Cheese"
-     ],
-     "all": [
-      "Panko Breaded Fish",
-      "Thin Cut Fries",
-      "Indiana Coleslaw",
-      "Smoked Pork Chop",
-      "Cavatappi Macaroni and Beer Cheese",
-      "Corn Casserole",
-      "Roasted Brussels Sprouts"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "open",
-     "start": "16:00",
-     "end": "21:00",
-     "items": [
-      "Rotini",
-      "Garlic and Herb Breadstick",
-      "Vegetarian Chicken Nugget",
-      "Macaroni & Cheese",
-      "Country Fried Steak",
-      "Whipped Potatoes"
-     ],
-     "all": [
-      "Rotini",
-      "Garlic and Herb Breadstick",
-      "Whole Green Beans",
-      "Vegetarian Chicken Nugget",
-      "Macaroni & Cheese",
-      "Country Fried Steak",
-      "Whipped Potatoes"
-     ]
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Fried Pollock Bites",
-      "Salad Mexican (Ensalada)",
-      "Country Fried Steak",
-      "Ranch Pasta Salad"
-     ],
-     "all": [
-      "Fried Pollock Bites",
-      "Salad Mexican (Ensalada)",
-      "Country Fried Steak",
-      "Ranch Pasta Salad",
-      "Loaded Whipped Potatoes",
-      "Roasted Broccoli"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "closed",
-     "items": []
-    },
-    {
-     "name": "1bowl",
-     "status": "open",
-     "start": "17:00",
-     "end": "20:00",
-     "items": [
-      "Indian Butter Chicken Bowl",
-      "Indian Butter Chickpea Bowl",
-      "Strawberry Peach Sunrise Smoothie Bowl",
-      "Yogurt & Fruit Bowl"
-     ],
-     "all": [
-      "Indian Butter Chicken Bowl",
-      "Indian Butter Chickpea Bowl",
-      "Strawberry Peach Sunrise Smoothie Bowl",
-      "Yogurt & Fruit Bowl"
-     ]
-    }
-   ]
-  },
-  "lunch-tomorrow": {
-   "meal": "lunch",
-   "when": "tomorrow",
    "date": "2026-12-12",
-   "title": "Lunch tomorrow, Sat Dec 12",
+   "title": "Lunch today, Sat Dec 12",
    "courts": [
     {
      "name": "Earhart",
@@ -316,11 +101,11 @@
     }
    ]
   },
-  "dinner-tomorrow": {
+  "dinner-today": {
    "meal": "dinner",
-   "when": "tomorrow",
+   "when": "today",
    "date": "2026-12-12",
-   "title": "Dinner tomorrow, Sat Dec 12",
+   "title": "Dinner today, Sat Dec 12",
    "courts": [
     {
      "name": "Earhart",
@@ -400,6 +185,195 @@
      "all": [
       "Yogurt & Fruit Bowl"
      ]
+    }
+   ]
+  },
+  "lunch-tomorrow": {
+   "meal": "lunch",
+   "when": "tomorrow",
+   "date": "2026-12-13",
+   "title": "Lunch tomorrow, Sun Dec 13",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Breaded Pork Tenderloin",
+      "Creamy Coleslaw",
+      "Chicken And Noodles",
+      "Whipped Potatoes"
+     ],
+     "all": [
+      "Breaded Pork Tenderloin",
+      "Creamy Coleslaw",
+      "Sidewinders French Fries",
+      "Chicken And Noodles",
+      "Whipped Potatoes",
+      "Pesto Alfredo Linguini",
+      "Green Beans"
+     ]
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Breaded Chicken Strips",
+      "Waffle Fries",
+      "Lasagna",
+      "Vegetable Lasagna"
+     ],
+     "all": [
+      "Breaded Chicken Strips",
+      "Waffle Fries",
+      "Lasagna",
+      "Vegetable Lasagna",
+      "Fresh Spinach",
+      "Vegan Quinoa and Peppers",
+      "Garlic Knots"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Wiley",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Windsor",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Taco Seasoned Ground Beef",
+      "Diced Chicken for Burrito Bowl"
+     ],
+     "all": [
+      "Taco Seasoned Ground Beef",
+      "Diced Chicken for Burrito Bowl",
+      "Burrito Bar"
+     ]
+    },
+    {
+     "name": "1bowl",
+     "status": "closed",
+     "items": []
+    }
+   ]
+  },
+  "dinner-tomorrow": {
+   "meal": "dinner",
+   "when": "tomorrow",
+   "date": "2026-12-13",
+   "title": "Dinner tomorrow, Sun Dec 13",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Polish Sausage",
+      "Potato Gems",
+      "Chicken And Noodles",
+      "Whipped Potatoes"
+     ],
+     "all": [
+      "Polish Sausage",
+      "Potato Gems",
+      "Chicken And Noodles",
+      "Whipped Potatoes",
+      "Pesto Alfredo Linguini",
+      "Green Beans"
+     ]
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Breaded Chicken Strips",
+      "Waffle Fries",
+      "Lasagna",
+      "Vegetable Lasagna"
+     ],
+     "all": [
+      "Breaded Chicken Strips",
+      "Waffle Fries",
+      "Lasagna",
+      "Vegetable Lasagna",
+      "Fresh Spinach",
+      "Vegan Quinoa and Peppers",
+      "Garlic Knots"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Chicken Sausage Patty",
+      "Scrambled Eggs",
+      "Boneless Chicken Wings",
+      "Whipped Potatoes"
+     ],
+     "all": [
+      "Chicken Sausage Patty",
+      "Scrambled Eggs",
+      "French Toast Sticks",
+      "Boneless Chicken Wings",
+      "Whipped Potatoes",
+      "Corn"
+     ]
+    },
+    {
+     "name": "Wiley",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Wiley's Chicken Tacos",
+      "Seasoned Fried Potatoes",
+      "Lasagna",
+      "Chicken and Broccoli Alfredo"
+     ],
+     "all": [
+      "Wiley's Chicken Tacos",
+      "Seasoned Fried Potatoes",
+      "Lasagna",
+      "Chicken and Broccoli Alfredo",
+      "Garlic Cheddar Biscuit",
+      "Peas"
+     ]
+    },
+    {
+     "name": "Windsor",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Fajita Seasoned Beef",
+      "Chorizo Pork Sausage"
+     ],
+     "all": [
+      "Fajita Seasoned Beef",
+      "Chorizo Pork Sausage",
+      "Burrito Bar"
+     ]
+    },
+    {
+     "name": "1bowl",
+     "status": "closed",
+     "items": []
     }
    ]
   }
