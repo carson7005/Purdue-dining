@@ -1,200 +1,11 @@
 {
- "generated": "2026-12-13T04:16-05:00",
+ "generated": "2026-12-14T00:48-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
    "when": "today",
-   "date": "2026-12-13",
-   "title": "Lunch today, Sun Dec 13",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Breaded Pork Tenderloin",
-      "Creamy Coleslaw",
-      "Chicken And Noodles",
-      "Whipped Potatoes"
-     ],
-     "all": [
-      "Breaded Pork Tenderloin",
-      "Creamy Coleslaw",
-      "Sidewinders French Fries",
-      "Chicken And Noodles",
-      "Whipped Potatoes",
-      "Pesto Alfredo Linguini",
-      "Green Beans"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Breaded Chicken Strips",
-      "Waffle Fries",
-      "Lasagna",
-      "Vegetable Lasagna"
-     ],
-     "all": [
-      "Breaded Chicken Strips",
-      "Waffle Fries",
-      "Lasagna",
-      "Vegetable Lasagna",
-      "Fresh Spinach",
-      "Vegan Quinoa and Peppers",
-      "Garlic Knots"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "closed",
-     "items": []
-    },
-    {
-     "name": "Wiley",
-     "status": "closed",
-     "items": []
-    },
-    {
-     "name": "Windsor",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Taco Seasoned Ground Beef",
-      "Diced Chicken for Burrito Bowl"
-     ],
-     "all": [
-      "Taco Seasoned Ground Beef",
-      "Diced Chicken for Burrito Bowl",
-      "Burrito Bar"
-     ]
-    },
-    {
-     "name": "1bowl",
-     "status": "closed",
-     "items": []
-    }
-   ]
-  },
-  "dinner-today": {
-   "meal": "dinner",
-   "when": "today",
-   "date": "2026-12-13",
-   "title": "Dinner today, Sun Dec 13",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Polish Sausage",
-      "Potato Gems",
-      "Chicken And Noodles",
-      "Whipped Potatoes"
-     ],
-     "all": [
-      "Polish Sausage",
-      "Potato Gems",
-      "Chicken And Noodles",
-      "Whipped Potatoes",
-      "Pesto Alfredo Linguini",
-      "Green Beans"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Breaded Chicken Strips",
-      "Waffle Fries",
-      "Lasagna",
-      "Vegetable Lasagna"
-     ],
-     "all": [
-      "Breaded Chicken Strips",
-      "Waffle Fries",
-      "Lasagna",
-      "Vegetable Lasagna",
-      "Fresh Spinach",
-      "Vegan Quinoa and Peppers",
-      "Garlic Knots"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Chicken Sausage Patty",
-      "Scrambled Eggs",
-      "Boneless Chicken Wings",
-      "Whipped Potatoes"
-     ],
-     "all": [
-      "Chicken Sausage Patty",
-      "Scrambled Eggs",
-      "French Toast Sticks",
-      "Boneless Chicken Wings",
-      "Whipped Potatoes",
-      "Corn"
-     ]
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Wiley's Chicken Tacos",
-      "Seasoned Fried Potatoes",
-      "Lasagna",
-      "Chicken and Broccoli Alfredo"
-     ],
-     "all": [
-      "Wiley's Chicken Tacos",
-      "Seasoned Fried Potatoes",
-      "Lasagna",
-      "Chicken and Broccoli Alfredo",
-      "Garlic Cheddar Biscuit",
-      "Peas"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Fajita Seasoned Beef",
-      "Chorizo Pork Sausage"
-     ],
-     "all": [
-      "Fajita Seasoned Beef",
-      "Chorizo Pork Sausage",
-      "Burrito Bar"
-     ]
-    },
-    {
-     "name": "1bowl",
-     "status": "closed",
-     "items": []
-    }
-   ]
-  },
-  "lunch-tomorrow": {
-   "meal": "lunch",
-   "when": "tomorrow",
    "date": "2026-12-14",
-   "title": "Lunch tomorrow, Mon Dec 14",
+   "title": "Lunch today, Mon Dec 14",
    "courts": [
     {
      "name": "Earhart",
@@ -312,11 +123,11 @@
     }
    ]
   },
-  "dinner-tomorrow": {
+  "dinner-today": {
    "meal": "dinner",
-   "when": "tomorrow",
+   "when": "today",
    "date": "2026-12-14",
-   "title": "Dinner tomorrow, Mon Dec 14",
+   "title": "Dinner today, Mon Dec 14",
    "courts": [
     {
      "name": "Earhart",
@@ -434,6 +245,254 @@
      "all": [
       "Chicken Alfredo Bowl",
       "Vegetarian Chicken Alfredo Bowl",
+      "Yogurt & Fruit Bowl"
+     ]
+    }
+   ]
+  },
+  "lunch-tomorrow": {
+   "meal": "lunch",
+   "when": "tomorrow",
+   "date": "2026-12-15",
+   "title": "Lunch tomorrow, Tue Dec 15",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Mini Corn Dogs",
+      "Sidewinders French Fries",
+      "MYO Mac and Cheese Bar"
+     ],
+     "all": [
+      "Mini Corn Dogs",
+      "Sidewinders French Fries",
+      "MYO Mac and Cheese Bar"
+     ]
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Scrambled Eggs",
+      "Biscuits",
+      "Taco Seasoned Ground Beef",
+      "Corn Taco Shells"
+     ],
+     "all": [
+      "Scrambled Eggs",
+      "Biscuits",
+      "Smokey Links",
+      "Potato Gems",
+      "Taco Seasoned Ground Beef",
+      "Corn Taco Shells",
+      "Diced Onion",
+      "Diced Tomatoes",
+      "Refried Beans",
+      "Crema"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Four Cheese Pasta",
+      "Garlic and Herb Breadstick",
+      "Beef Vegetable Stir Fry",
+      "Sweet And Sour Tofu",
+      "Tempura Chicken",
+      "Mini Spring Rolls"
+     ],
+     "all": [
+      "Four Cheese Pasta",
+      "Garlic and Herb Breadstick",
+      "Roasted Broccoli",
+      "Beef Vegetable Stir Fry",
+      "Sweet And Sour Tofu",
+      "Tempura Chicken",
+      "Mini Spring Rolls"
+     ]
+    },
+    {
+     "name": "Wiley",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Xochitl's Al Pastor Pork",
+      "Lilian's Poblano Rice",
+      "Popcorn Shrimp",
+      "Fried Pollock Bites"
+     ],
+     "all": [
+      "Xochitl's Al Pastor Pork",
+      "Lilian's Poblano Rice",
+      "Charrobeans",
+      "Popcorn Shrimp",
+      "Fried Pollock Bites",
+      "Lemon Wedges",
+      "Thin Cut Fries",
+      "Roasted Broccoli"
+     ]
+    },
+    {
+     "name": "Windsor",
+     "status": "open",
+     "start": "10:00",
+     "end": "14:00",
+     "items": [
+      "Bang Bang Shrimp",
+      "Red Cabbage"
+     ],
+     "all": [
+      "Bang Bang Shrimp",
+      "Red Cabbage",
+      "Diced Tomatoes",
+      "Chopped Green Onions",
+      "Stir Fry Vegetables"
+     ]
+    },
+    {
+     "name": "1bowl",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Orange Chicken Bowl",
+      "Vegetarian Orange Tofu Bowl",
+      "Yogurt & Fruit Bowl"
+     ],
+     "all": [
+      "Orange Chicken Bowl",
+      "Vegetarian Orange Tofu Bowl",
+      "Yogurt & Fruit Bowl"
+     ]
+    }
+   ]
+  },
+  "dinner-tomorrow": {
+   "meal": "dinner",
+   "when": "tomorrow",
+   "date": "2026-12-15",
+   "title": "Dinner tomorrow, Tue Dec 15",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Mini Corn Dogs",
+      "Sidewinders French Fries",
+      "MYO Mac and Cheese Bar"
+     ],
+     "all": [
+      "Mini Corn Dogs",
+      "Sidewinders French Fries",
+      "MYO Mac and Cheese Bar"
+     ]
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "BoilerQ BBQ Andouille Sausage",
+      "Thin Cut Fries",
+      "Taco Seasoned Ground Beef",
+      "Corn Taco Shells"
+     ],
+     "all": [
+      "BoilerQ BBQ Andouille Sausage",
+      "Thin Cut Fries",
+      "Fried Pickles",
+      "Taco Seasoned Ground Beef",
+      "Corn Taco Shells",
+      "Diced Onion",
+      "Diced Tomatoes",
+      "Refried Beans",
+      "Crema"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Four Cheese Pasta",
+      "Garlic and Herb Breadstick",
+      "Beef Vegetable Stir Fry",
+      "Sweet And Sour Tofu",
+      "Tempura Chicken",
+      "Mini Spring Rolls"
+     ],
+     "all": [
+      "Four Cheese Pasta",
+      "Garlic and Herb Breadstick",
+      "Roasted Broccoli",
+      "Beef Vegetable Stir Fry",
+      "Sweet And Sour Tofu",
+      "Tempura Chicken",
+      "Mini Spring Rolls"
+     ]
+    },
+    {
+     "name": "Wiley",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "La Fonda Ribs",
+      "Rachel's Refried Beans",
+      "General Tso Chicken",
+      "Pork Potstickers"
+     ],
+     "all": [
+      "La Fonda Ribs",
+      "Rachel's Refried Beans",
+      "General Tso Chicken",
+      "Pork Potstickers",
+      "Roasted Broccoli"
+     ]
+    },
+    {
+     "name": "Windsor",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Bang Bang Shrimp",
+      "Red Cabbage"
+     ],
+     "all": [
+      "Bang Bang Shrimp",
+      "Red Cabbage",
+      "Diced Tomatoes",
+      "Chopped Green Onions",
+      "Stir Fry Vegetables"
+     ]
+    },
+    {
+     "name": "1bowl",
+     "status": "open",
+     "start": "17:00",
+     "end": "20:00",
+     "items": [
+      "Orange Chicken Bowl",
+      "Vegetarian Orange Tofu Bowl",
+      "Yogurt & Fruit Bowl"
+     ],
+     "all": [
+      "Orange Chicken Bowl",
+      "Vegetarian Orange Tofu Bowl",
       "Yogurt & Fruit Bowl"
      ]
     }
