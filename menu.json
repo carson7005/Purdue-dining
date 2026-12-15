@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T07:07-05:00",
+ "generated": "2026-12-15T10:38-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
@@ -13,11 +13,12 @@
      "start": "11:00",
      "end": "14:00",
      "items": [
+      "Fried Pollock Bites",
       "Mini Corn Dogs",
-      "Sidewinders French Fries",
       "MYO Mac and Cheese Bar"
      ],
      "all": [
+      "Fried Pollock Bites",
       "Mini Corn Dogs",
       "Sidewinders French Fries",
       "MYO Mac and Cheese Bar"
@@ -37,7 +38,7 @@
      "all": [
       "Scrambled Eggs",
       "Biscuits",
-      "Smokey Links",
+      "Bacon",
       "Potato Gems",
       "Taco Seasoned Ground Beef",
       "Corn Taco Shells",
@@ -333,8 +334,24 @@
     },
     {
      "name": "Wiley",
-     "status": "unknown",
-     "items": []
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Homemade Beef Barbacoa",
+      "Rudy's Spanish Rice",
+      "Smash Burger",
+      "Caramelized Onions"
+     ],
+     "all": [
+      "Homemade Beef Barbacoa",
+      "Rudy's Spanish Rice",
+      "Smash Burger",
+      "Caramelized Onions",
+      "Sauteed Mushrooms",
+      "Thin Cut Fries",
+      "Garlic Roasted Green Beans"
+     ]
     },
     {
      "name": "Windsor",
@@ -447,8 +464,23 @@
     },
     {
      "name": "Wiley",
-     "status": "unknown",
-     "items": []
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Chorichicken",
+      "Seasoned Fried Potatoes",
+      "Grilled Cheese",
+      "Chunky Tomato Basil Soup"
+     ],
+     "all": [
+      "Chorichicken",
+      "Seasoned Fried Potatoes",
+      "Grilled Cheese",
+      "Chunky Tomato Basil Soup",
+      "Creamy Broccoli Cheese Soup",
+      "Peas"
+     ]
     },
     {
      "name": "Windsor",
