@@ -1,234 +1,11 @@
 {
- "generated": "2026-12-14T04:40-05:00",
+ "generated": "2026-12-15T07:07-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
    "when": "today",
-   "date": "2026-12-14",
-   "title": "Lunch today, Mon Dec 14",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Harissa Tofu with Sweet Potato",
-      "Fried Pollock Bites"
-     ],
-     "all": [
-      "Harissa Tofu with Sweet Potato",
-      "Fried Pollock Bites",
-      "Roasted Seasoned Broccoli",
-      "Wild Rice",
-      "Garlic Cheddar Biscuit"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Build Your Own Steakhouse Burger",
-      "Thin Cut Fries",
-      "Penne Pasta",
-      "Southern Style Chicken Breast Patty"
-     ],
-     "all": [
-      "Build Your Own Steakhouse Burger",
-      "Thin Cut Fries",
-      "Penne Pasta",
-      "Southern Style Chicken Breast Patty",
-      "Garlic and Rosemary Eggplant",
-      "New York Blend Cheese",
-      "Fresh Basil",
-      "Roasted Fresh Asparagus"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Rotini",
-      "Texas Toast Garlic Bread",
-      "Smoked Pulled Pork",
-      "Sweet Potato Fries",
-      "Make Your Own Mac and Cheese Bar"
-     ],
-     "all": [
-      "Rotini",
-      "Texas Toast Garlic Bread",
-      "Smoked Pulled Pork",
-      "Sweet Potato Fries",
-      "Creamy Coleslaw",
-      "Corn",
-      "Make Your Own Mac and Cheese Bar"
-     ]
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Chicken Carnitas",
-      "Seasoned Fried Potatoes",
-      "Garlic Mashed Potatoes",
-      "Garlic Roasted Green Beans"
-     ],
-     "all": [
-      "Chicken Carnitas",
-      "Seasoned Fried Potatoes",
-      "Marlow's Esquite Corn",
-      "Garlic Mashed Potatoes",
-      "Garlic Roasted Green Beans"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "unknown",
-     "items": []
-    },
-    {
-     "name": "1bowl",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Chicken Alfredo Bowl",
-      "Vegetarian Chicken Alfredo Bowl",
-      "Yogurt & Fruit Bowl"
-     ],
-     "all": [
-      "Chicken Alfredo Bowl",
-      "Vegetarian Chicken Alfredo Bowl",
-      "Yogurt & Fruit Bowl"
-     ]
-    }
-   ]
-  },
-  "dinner-today": {
-   "meal": "dinner",
-   "when": "today",
-   "date": "2026-12-14",
-   "title": "Dinner today, Mon Dec 14",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Sloppy Joe",
-      "Cheddar Jalapeno Potato Nugget",
-      "Harissa Tofu with Sweet Potato",
-      "Pub House Battered Pollock"
-     ],
-     "all": [
-      "Sloppy Joe",
-      "Cheddar Jalapeno Potato Nugget",
-      "Harissa Tofu with Sweet Potato",
-      "Pub House Battered Pollock",
-      "Roasted Seasoned Broccoli",
-      "Wild Rice",
-      "Garlic Cheddar Biscuit"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Breaded Pork Tenderloin",
-      "Roasted Brussels Sprouts",
-      "Spaghetti",
-      "Cincinnati Skyline Chili"
-     ],
-     "all": [
-      "Breaded Pork Tenderloin",
-      "Roasted Brussels Sprouts",
-      "Breaded Onion Rings",
-      "Spaghetti",
-      "Cincinnati Skyline Chili",
-      "Kidney Beans",
-      "Diced Onion",
-      "Jalapeno Pepper Rings"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Rotini",
-      "Texas Toast Garlic Bread",
-      "Smoked Pulled Pork",
-      "Sweet Potato Fries",
-      "Make Your Own Mac and Cheese Bar"
-     ],
-     "all": [
-      "Rotini",
-      "Texas Toast Garlic Bread",
-      "Smoked Pulled Pork",
-      "Sweet Potato Fries",
-      "Creamy Coleslaw",
-      "Corn",
-      "Make Your Own Mac and Cheese Bar"
-     ]
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Shrimp Fajitas",
-      "Marlow's Esquite Corn",
-      "Macaroni & Cheese",
-      "Mini Corn Dogs"
-     ],
-     "all": [
-      "Shrimp Fajitas",
-      "Marlow's Esquite Corn",
-      "Macaroni & Cheese",
-      "Mini Corn Dogs",
-      "Baked Beans",
-      "Grilled Zucchini"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "unknown",
-     "items": []
-    },
-    {
-     "name": "1bowl",
-     "status": "open",
-     "start": "17:00",
-     "end": "20:00",
-     "items": [
-      "Chicken Alfredo Bowl",
-      "Vegetarian Chicken Alfredo Bowl",
-      "Yogurt & Fruit Bowl"
-     ],
-     "all": [
-      "Chicken Alfredo Bowl",
-      "Vegetarian Chicken Alfredo Bowl",
-      "Yogurt & Fruit Bowl"
-     ]
-    }
-   ]
-  },
-  "lunch-tomorrow": {
-   "meal": "lunch",
-   "when": "tomorrow",
    "date": "2026-12-15",
-   "title": "Lunch tomorrow, Tue Dec 15",
+   "title": "Lunch today, Tue Dec 15",
    "courts": [
     {
      "name": "Earhart",
@@ -350,11 +127,11 @@
     }
    ]
   },
-  "dinner-tomorrow": {
+  "dinner-today": {
    "meal": "dinner",
-   "when": "tomorrow",
+   "when": "today",
    "date": "2026-12-15",
-   "title": "Dinner tomorrow, Tue Dec 15",
+   "title": "Dinner today, Tue Dec 15",
    "courts": [
     {
      "name": "Earhart",
@@ -467,6 +244,240 @@
      "all": [
       "Orange Chicken Bowl",
       "Vegetarian Orange Tofu Bowl",
+      "Yogurt & Fruit Bowl"
+     ]
+    }
+   ]
+  },
+  "lunch-tomorrow": {
+   "meal": "lunch",
+   "when": "tomorrow",
+   "date": "2026-12-16",
+   "title": "Lunch tomorrow, Wed Dec 16",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Bratwurst",
+      "Sweet Pickle Relish",
+      "Beef Pot Roast",
+      "Mushroom and Asparagus Risotto"
+     ],
+     "all": [
+      "Bratwurst",
+      "Sweet Pickle Relish",
+      "Diced Onion",
+      "Sourdough Hoagie Roll",
+      "Pretzel Breadsticks",
+      "Beef Pot Roast",
+      "Mushroom and Asparagus Risotto",
+      "Cornbread",
+      "Roasted Autumn Carrots",
+      "Rosemary Roasted Potatoes",
+      "Fresh Broccoli Florets"
+     ]
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Mini Corn Dogs",
+      "Thin Cut Fries",
+      "Beef Gyros",
+      "Roasted Eggplant and Vegetables"
+     ],
+     "all": [
+      "Mini Corn Dogs",
+      "Thin Cut Fries",
+      "Monterey Vegetables",
+      "Beef Gyros",
+      "Roasted Eggplant and Vegetables",
+      "Greek Potatoes",
+      "Greek Freak Seasoning",
+      "Pita Folds",
+      "Crumbled Feta Cheese",
+      "Sliced Tomatoes",
+      "Roasted Chickpeas"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Pepperoni Sausage Pizza",
+      "Cheez Stix",
+      "Fettuccine Alfredo",
+      "Broccoli Florets",
+      "Vegan Pub Fried Fish",
+      "Pub House Battered Pollock"
+     ],
+     "all": [
+      "Pepperoni Sausage Pizza",
+      "Cheez Stix",
+      "Garlic and Herb Breadstick",
+      "Fettuccine Alfredo",
+      "Broccoli Florets",
+      "Vegan Pub Fried Fish",
+      "Pub House Battered Pollock",
+      "Malt Vinegar",
+      "Creamy Coleslaw",
+      "Crinkle Cut Fries"
+     ]
+    },
+    {
+     "name": "Wiley",
+     "status": "unknown",
+     "items": []
+    },
+    {
+     "name": "Windsor",
+     "status": "open",
+     "start": "10:00",
+     "end": "14:00",
+     "items": [
+      "Halal Beef Patty",
+      "Marinated Balsamic Portabella"
+     ],
+     "all": [
+      "Halal Beef Patty",
+      "Marinated Balsamic Portabella",
+      "Pepper Jack Cheese",
+      "Thin Cut Fries",
+      "Roasted Broccoli"
+     ]
+    },
+    {
+     "name": "1bowl",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Fried Cheese Ravioli Bowl",
+      "Yogurt & Fruit Bowl"
+     ],
+     "all": [
+      "Fried Cheese Ravioli Bowl",
+      "Yogurt & Fruit Bowl"
+     ]
+    }
+   ]
+  },
+  "dinner-tomorrow": {
+   "meal": "dinner",
+   "when": "tomorrow",
+   "date": "2026-12-16",
+   "title": "Dinner tomorrow, Wed Dec 16",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Mesquite Seasoned Bone In Chicken Breast",
+      "Pretzel Breadsticks",
+      "Pasta Carbonara",
+      "Ratatouille Pasta"
+     ],
+     "all": [
+      "Mesquite Seasoned Bone In Chicken Breast",
+      "Pretzel Breadsticks",
+      "Pasta Carbonara",
+      "Ratatouille Pasta",
+      "Parmesan Roasted Fingerling Potatoes",
+      "Roasted Brussels Sprouts",
+      "Herb Focaccia Bread"
+     ]
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Hamburger",
+      "Thin Cut Fries",
+      "Beef Gyros",
+      "Roasted Eggplant and Vegetables"
+     ],
+     "all": [
+      "Hamburger",
+      "Thin Cut Fries",
+      "Beef Gyros",
+      "Roasted Eggplant and Vegetables",
+      "Greek Potatoes",
+      "Pita Folds",
+      "Crumbled Feta Cheese",
+      "Sliced Tomatoes",
+      "Roasted Chickpeas"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Pepperoni Sausage Pizza",
+      "Cheez Stix",
+      "Fettuccine Alfredo",
+      "Broccoli Florets",
+      "Vegan Pub Fried Fish",
+      "Pub House Battered Pollock"
+     ],
+     "all": [
+      "Pepperoni Sausage Pizza",
+      "Cheez Stix",
+      "Garlic and Herb Breadstick",
+      "Fettuccine Alfredo",
+      "Broccoli Florets",
+      "Vegan Pub Fried Fish",
+      "Pub House Battered Pollock",
+      "Malt Vinegar",
+      "Creamy Coleslaw",
+      "Crinkle Cut Fries"
+     ]
+    },
+    {
+     "name": "Wiley",
+     "status": "unknown",
+     "items": []
+    },
+    {
+     "name": "Windsor",
+     "status": "open",
+     "start": "17:00",
+     "end": "21:00",
+     "items": [
+      "Halal Beef Patty",
+      "Marinated Balsamic Portabella Mushrooms"
+     ],
+     "all": [
+      "Halal Beef Patty",
+      "Marinated Balsamic Portabella Mushrooms",
+      "Pepper Jack Cheese",
+      "Thin Cut Fries",
+      "Roasted Broccoli"
+     ]
+    },
+    {
+     "name": "1bowl",
+     "status": "open",
+     "start": "17:00",
+     "end": "20:00",
+     "items": [
+      "Fried Cheese Ravioli Bowl",
+      "Yogurt & Fruit Bowl"
+     ],
+     "all": [
+      "Fried Cheese Ravioli Bowl",
       "Yogurt & Fruit Bowl"
      ]
     }
