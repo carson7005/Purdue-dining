@@ -938,8 +938,8 @@
    "last": "2026-12-16"
   },
   "Mini Roasted Peppers": {
-   "prev": null,
-   "last": "2026-12-11"
+   "prev": "2026-12-11",
+   "last": "2026-12-16"
   },
   "Mini Spring Rolls": {
    "prev": null,
@@ -1015,6 +1015,10 @@
   },
   "Peas": {
    "prev": "2026-12-13",
+   "last": "2026-12-16"
+  },
+  "Peas and Carrots": {
+   "prev": null,
    "last": "2026-12-16"
   },
   "Penne Pasta": {
@@ -1213,6 +1217,10 @@
    "prev": null,
    "last": "2026-12-14"
   },
+  "Roasted Zucchini and Squash": {
+   "prev": null,
+   "last": "2026-12-16"
+  },
   "Rosemary Roasted Potatoes": {
    "prev": "2026-12-08",
    "last": "2026-12-16"
@@ -1240,6 +1248,10 @@
   "Sausage Patty": {
    "prev": null,
    "last": "2026-12-06"
+  },
+  "Sausage Pizza": {
+   "prev": null,
+   "last": "2026-12-16"
   },
   "Sauteed Cabbage": {
    "prev": "2026-12-03",
@@ -1429,6 +1441,10 @@
    "prev": null,
    "last": "2026-12-02"
   },
+  "Sweet and Smokey Bone In Chicken Breast": {
+   "prev": null,
+   "last": "2026-12-16"
+  },
   "Sweet and Spicy Pork Tenderloin": {
    "prev": null,
    "last": "2026-12-09"
@@ -1462,8 +1478,8 @@
    "last": "2026-12-12"
   },
   "Texas Toast Garlic Bread": {
-   "prev": "2026-12-10",
-   "last": "2026-12-14"
+   "prev": "2026-12-14",
+   "last": "2026-12-16"
   },
   "Thai Curry Veggie Burger": {
    "prev": "2026-12-03",

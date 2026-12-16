@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:36-05:00",
+ "generated": "2026-12-16T17:42-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
@@ -26,6 +26,7 @@
       "Pretzel Breadsticks",
       "Beef Pot Roast",
       "Mushroom and Asparagus Risotto",
+      "Mini Roasted Peppers",
       "Cornbread",
       "Roasted Autumn Carrots",
       "Rosemary Roasted Potatoes",
@@ -46,7 +47,7 @@
      "all": [
       "Mini Corn Dogs",
       "Thin Cut Fries",
-      "Monterey Vegetables",
+      "Roasted Zucchini and Squash",
       "Beef Gyros",
       "Roasted Eggplant and Vegetables",
       "Greek Potatoes",
@@ -63,18 +64,18 @@
      "start": "11:00",
      "end": "14:00",
      "items": [
-      "Pepperoni Sausage Pizza",
+      "Sausage Pizza",
       "Cheez Stix",
       "Fettuccine Alfredo",
-      "Garlic and Herb Breadstick",
+      "Texas Toast Garlic Bread",
       "Vegan Pub Fried Fish",
       "Pub House Battered Pollock"
      ],
      "all": [
-      "Pepperoni Sausage Pizza",
+      "Sausage Pizza",
       "Cheez Stix",
       "Fettuccine Alfredo",
-      "Garlic and Herb Breadstick",
+      "Texas Toast Garlic Bread",
       "Broccoli Florets",
       "Vegan Pub Fried Fish",
       "Pub House Battered Pollock",
@@ -149,13 +150,13 @@
      "start": "17:00",
      "end": "21:00",
      "items": [
-      "Mesquite Seasoned Bone In Chicken Breast",
+      "Sweet and Smokey Bone In Chicken Breast",
       "Pretzel Breadsticks",
       "Pasta Carbonara",
       "Ratatouille Pasta"
      ],
      "all": [
-      "Mesquite Seasoned Bone In Chicken Breast",
+      "Sweet and Smokey Bone In Chicken Breast",
       "Pretzel Breadsticks",
       "Pasta Carbonara",
       "Ratatouille Pasta",
@@ -196,7 +197,7 @@
       "Pepperoni Sausage Pizza",
       "Cheez Stix",
       "Fettuccine Alfredo",
-      "Garlic and Herb Breadstick",
+      "Texas Toast Garlic Bread",
       "Vegan Pub Fried Fish",
       "Pub House Battered Pollock"
      ],
@@ -204,8 +205,8 @@
       "Pepperoni Sausage Pizza",
       "Cheez Stix",
       "Fettuccine Alfredo",
-      "Garlic and Herb Breadstick",
-      "Broccoli Florets",
+      "Texas Toast Garlic Bread",
+      "Peas and Carrots",
       "Vegan Pub Fried Fish",
       "Pub House Battered Pollock",
       "Malt Vinegar",
@@ -219,13 +220,13 @@
      "start": "17:00",
      "end": "21:00",
      "items": [
-      "Chorichicken",
+      "Homemade Beef Barbacoa",
       "Seasoned Fried Potatoes",
       "Grilled Cheese",
       "Chunky Tomato Basil Soup"
      ],
      "all": [
-      "Chorichicken",
+      "Homemade Beef Barbacoa",
       "Seasoned Fried Potatoes",
       "Grilled Cheese",
       "Chunky Tomato Basil Soup",
