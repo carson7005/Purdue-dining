@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T17:42-05:00",
+ "generated": "2026-12-16T20:53-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
@@ -194,24 +194,10 @@
      "start": "17:00",
      "end": "21:00",
      "items": [
-      "Pepperoni Sausage Pizza",
-      "Cheez Stix",
-      "Fettuccine Alfredo",
-      "Texas Toast Garlic Bread",
-      "Vegan Pub Fried Fish",
-      "Pub House Battered Pollock"
+      "Peas and Carrots"
      ],
      "all": [
-      "Pepperoni Sausage Pizza",
-      "Cheez Stix",
-      "Fettuccine Alfredo",
-      "Texas Toast Garlic Bread",
-      "Peas and Carrots",
-      "Vegan Pub Fried Fish",
-      "Pub House Battered Pollock",
-      "Malt Vinegar",
-      "Creamy Coleslaw",
-      "Crinkle Cut Fries"
+      "Peas and Carrots"
      ]
     },
     {
