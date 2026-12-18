@@ -1,256 +1,11 @@
 {
- "generated": "2026-12-17T19:56-05:00",
+ "generated": "2026-12-18T14:54-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
    "when": "today",
-   "date": "2026-12-17",
-   "title": "Lunch today, Thu Dec 17",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Beef Slider",
-      "Assorted Mini Danishes",
-      "Tempura Chicken",
-      "Vegan Chik Nuggets"
-     ],
-     "all": [
-      "Beef Slider",
-      "Assorted Mini Danishes",
-      "Sugar Cookie",
-      "Carmine's Tres Leches Tiramisu Cake",
-      "Pretzel Bread Sticks",
-      "Breaded Onion Rings",
-      "American Cheese",
-      "Tempura Chicken",
-      "Vegan Chik Nuggets"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Flame Grilled Burger Bar",
-      "Ciabatta Roll",
-      "Popcorn Chicken",
-      "Whipped Potatoes"
-     ],
-     "all": [
-      "Flame Grilled Burger Bar",
-      "Ciabatta Roll",
-      "Bacon",
-      "Leaf Lettuce",
-      "Avocado Spread",
-      "Potato Gems",
-      "Popcorn Chicken",
-      "Whipped Potatoes",
-      "Corn",
-      "Chopped Green Onions",
-      "Sriracha"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Spaghetti",
-      "Meatballs with Marinara",
-      "Grilled Cheese",
-      "Roasted Red Pepper and Gouda Soup",
-      "Kristina's Sweet Heat Chicken Wings",
-      "Boneless Chicken Wings"
-     ],
-     "all": [
-      "Spaghetti",
-      "Meatballs with Marinara",
-      "Grilled Cheese",
-      "Roasted Red Pepper and Gouda Soup",
-      "Vegetarian Potato Soup",
-      "Kristina's Sweet Heat Chicken Wings",
-      "Boneless Chicken Wings",
-      "Crinkle Cut Fries",
-      "Broccoli Cauliflower Mix"
-     ]
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Chicken Fajitas",
-      "Rudy's Spanish Rice",
-      "Creole Jambalaya",
-      "Oven Roasted Red Potatoes"
-     ],
-     "all": [
-      "Chicken Fajitas",
-      "Rudy's Spanish Rice",
-      "Santa Fe Corn",
-      "Creole Jambalaya",
-      "Oven Roasted Red Potatoes",
-      "Cornbread",
-      "Hush Puppies",
-      "Roasted Green Beans"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "open",
-     "start": "10:00",
-     "end": "14:00",
-     "items": [
-      "Chili Verde Chicken Empanada",
-      "Refried Beans"
-     ],
-     "all": [
-      "Chili Verde Chicken Empanada",
-      "Refried Beans",
-      "Baja Cream",
-      "Mini Roasted Peppers"
-     ]
-    },
-    {
-     "name": "1bowl",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Yogurt & Fruit Bowl"
-     ],
-     "all": [
-      "Yogurt & Fruit Bowl"
-     ]
-    }
-   ]
-  },
-  "dinner-today": {
-   "meal": "dinner",
-   "when": "today",
-   "date": "2026-12-17",
-   "title": "Dinner today, Thu Dec 17",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Baby Boilers",
-      "Fried Pickles",
-      "Chicken Fajita Bar"
-     ],
-     "all": [
-      "Baby Boilers",
-      "Fried Pickles",
-      "Chicken Fajita Bar"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Grilled Buffalo Chicken Breast",
-      "Potato Gems",
-      "Popcorn Chicken",
-      "Whipped Potatoes"
-     ],
-     "all": [
-      "Grilled Buffalo Chicken Breast",
-      "Potato Gems",
-      "Popcorn Chicken",
-      "Whipped Potatoes",
-      "Corn",
-      "Chopped Green Onions",
-      "Sriracha"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Spaghetti",
-      "Grilled Cheese",
-      "Vegetarian Potato Soup",
-      "Boneless Chicken Wings"
-     ],
-     "all": [
-      "Spaghetti",
-      "Grilled Cheese",
-      "Vegetarian Potato Soup",
-      "Boneless Chicken Wings"
-     ]
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Pork Carnitas",
-      "Rudy's Spanish Rice",
-      "Shrimp Fettuccine Alfredo",
-      "Fried Cheese Ravioli"
-     ],
-     "all": [
-      "Pork Carnitas",
-      "Rudy's Spanish Rice",
-      "Santa Fe Corn",
-      "Yucatan Pickled Onions",
-      "Shrimp Fettuccine Alfredo",
-      "Fried Cheese Ravioli",
-      "Garlic Cheddar Biscuit",
-      "Roasted Broccoli"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Chili Verde Chicken Empanada",
-      "Refried Beans"
-     ],
-     "all": [
-      "Chili Verde Chicken Empanada",
-      "Refried Beans",
-      "Fresh Pico De Gallo",
-      "Baja Cream",
-      "Mini Roasted Peppers"
-     ]
-    },
-    {
-     "name": "1bowl",
-     "status": "open",
-     "start": "17:00",
-     "end": "20:00",
-     "items": [
-      "Yogurt & Fruit Bowl"
-     ],
-     "all": [
-      "Yogurt & Fruit Bowl"
-     ]
-    }
-   ]
-  },
-  "lunch-tomorrow": {
-   "meal": "lunch",
-   "when": "tomorrow",
    "date": "2026-12-18",
-   "title": "Lunch tomorrow, Fri Dec 18",
+   "title": "Lunch today, Fri Dec 18",
    "courts": [
     {
      "name": "Earhart",
@@ -258,21 +13,25 @@
      "start": "11:00",
      "end": "14:00",
      "items": [
-      "Polish Sausage",
+      "Super Beef Hot Dog",
       "Sweet Pickle Relish",
-      "Oven Crisp Chicken Breast",
+      "Sweet & Smokey Chicken Breast",
       "Fried Cheese Ravioli"
      ],
      "all": [
-      "Polish Sausage",
+      "Super Beef Hot Dog",
       "Sweet Pickle Relish",
       "Sour Cream",
       "Jalapeno Pepper Rings",
+      "Pretzel Bread Sticks",
       "Waffle Fries",
-      "Oven Crisp Chicken Breast",
+      "Sweet & Smokey Chicken Breast",
       "Fried Cheese Ravioli",
       "Oven Roasted Herb Potatoes",
-      "Southwest Roasted Carrots"
+      "Roasted Brussels Sprouts",
+      "Zucchini",
+      "Southwest Roasted Carrots",
+      "Herb Focaccia Bread"
      ]
     },
     {
@@ -283,19 +42,22 @@
      "items": [
       "Vegan Pub Fried Fish",
       "Pub House Battered Pollock",
-      "Shepherds Pie",
-      "Vegetarian Shepherd Pie"
+      "Beef Gyros",
+      "Greek Potatoes"
      ],
      "all": [
       "Vegan Pub Fried Fish",
       "Pub House Battered Pollock",
       "Sidewinders French Fries",
-      "Battered Green Beans",
+      "Fried Pickles",
       "Creamy Coleslaw",
-      "Shepherds Pie",
-      "Vegetarian Shepherd Pie",
+      "Beef Gyros",
+      "Greek Potatoes",
       "Sauteed Cabbage",
-      "Marble Rye Bread"
+      "Pita Folds",
+      "Crumbled Feta Cheese",
+      "Sliced Tomatoes",
+      "Leaf Lettuce"
      ]
     },
     {
@@ -311,17 +73,17 @@
      "items": [
       "Steak Fajitas",
       "Rachel's Refried Beans",
-      "Indian Butter Chicken",
+      "Chicken Tenders",
       "Tandoori Naan"
      ],
      "all": [
       "Steak Fajitas",
       "Rachel's Refried Beans",
-      "Indian Butter Chicken",
+      "Chicken Tenders",
       "Tandoori Naan",
       "Samosa",
       "Raita",
-      "Peas"
+      "Mixed Vegetables"
      ]
     },
     {
@@ -339,7 +101,7 @@
       "Diced Tomatoes",
       "Parmesan Crisps",
       "Chopped Green Onions",
-      "Peas"
+      "Asparagus"
      ]
     },
     {
@@ -360,11 +122,11 @@
     }
    ]
   },
-  "dinner-tomorrow": {
+  "dinner-today": {
    "meal": "dinner",
-   "when": "tomorrow",
+   "when": "today",
    "date": "2026-12-18",
-   "title": "Dinner tomorrow, Fri Dec 18",
+   "title": "Dinner today, Fri Dec 18",
    "courts": [
     {
      "name": "Earhart",
@@ -381,7 +143,7 @@
       "Super Beef Hot Dog",
       "Sweet Pickle Relish",
       "Sour Cream",
-      "Jalapeno Pepper Rings",
+      "Jalapeno Peppers",
       "Waffle Fries",
       "Baby Back Ribs",
       "Roasted Fingerling Potatoes",
@@ -442,6 +204,126 @@
       "Purdue Pete Vegetarian Chicken Bowl",
       "Yogurt & Fruit Bowl"
      ]
+    }
+   ]
+  },
+  "lunch-tomorrow": {
+   "meal": "lunch",
+   "when": "tomorrow",
+   "date": "2026-12-19",
+   "title": "Lunch tomorrow, Sat Dec 19",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "11:00",
+     "end": "14:00",
+     "items": [
+      "Scrambled Eggs",
+      "Hard Cooked Eggs",
+      "Chili",
+      "Cheddar Cauliflower Bisque"
+     ],
+     "all": [
+      "Scrambled Eggs",
+      "Hard Cooked Eggs",
+      "Potato Gems",
+      "Smokey Links",
+      "Biscuits",
+      "Chili",
+      "Cheddar Cauliflower Bisque",
+      "Roasted Red Pepper and Gouda Soup",
+      "Vegetable Minestrone Soup",
+      "Pretzel Breadsticks",
+      "Sour Cream",
+      "Diced Onion",
+      "Crostini"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Wiley",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Windsor",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "1bowl",
+     "status": "closed",
+     "items": []
+    }
+   ]
+  },
+  "dinner-tomorrow": {
+   "meal": "dinner",
+   "when": "tomorrow",
+   "date": "2026-12-19",
+   "title": "Dinner tomorrow, Sat Dec 19",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Ford",
+     "status": "open",
+     "start": "17:00",
+     "end": "19:00",
+     "items": [
+      "Scrambled Eggs",
+      "Hard Cooked Eggs",
+      "Chili",
+      "Cheddar Cauliflower Bisque"
+     ],
+     "all": [
+      "Scrambled Eggs",
+      "Hard Cooked Eggs",
+      "Potato Gems",
+      "Smokey Links",
+      "Biscuits",
+      "Chili",
+      "Cheddar Cauliflower Bisque",
+      "Roasted Red Pepper and Gouda Soup",
+      "Vegetable Minestrone Soup",
+      "Pretzel Breadsticks",
+      "Sour Cream",
+      "Diced Onion",
+      "Crostini"
+     ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Wiley",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Windsor",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "1bowl",
+     "status": "closed",
+     "items": []
     }
    ]
   }
