@@ -17,9 +17,17 @@
    "prev": null,
    "last": "2026-12-09"
   },
+  "American Cheese": {
+   "prev": null,
+   "last": "2026-12-17"
+  },
   "Apple Special": {
    "prev": null,
    "last": "2026-12-04"
+  },
+  "Assorted Mini Danishes": {
+   "prev": null,
+   "last": "2026-12-17"
   },
   "Austin Blues Pulled Pork": {
    "prev": null,
@@ -96,6 +104,10 @@
   "Beef Short Ribs Korean BBQ (Galbi)": {
    "prev": null,
    "last": "2026-12-10"
+  },
+  "Beef Slider": {
+   "prev": null,
+   "last": "2026-12-17"
   },
   "Beef Vegetable Stir Fry": {
    "prev": null,
@@ -208,6 +220,10 @@
   "Caramelized Onions": {
    "prev": "2026-12-08",
    "last": "2026-12-16"
+  },
+  "Carmine's Tres Leches Tiramisu Cake": {
+   "prev": null,
+   "last": "2026-12-17"
   },
   "Carne Adobada": {
    "prev": "2026-12-06",
@@ -1125,6 +1141,10 @@
    "prev": "2026-12-05",
    "last": "2026-12-12"
   },
+  "Pretzel Bread Sticks": {
+   "prev": null,
+   "last": "2026-12-17"
+  },
   "Pretzel Breadsticks": {
    "prev": "2026-12-06",
    "last": "2026-12-16"
@@ -1428,6 +1448,10 @@
   "Street Corn Queso Cheese": {
    "prev": null,
    "last": "2026-12-12"
+  },
+  "Sugar Cookie": {
+   "prev": null,
+   "last": "2026-12-17"
   },
   "Super Beef Hot Dog": {
    "prev": null,

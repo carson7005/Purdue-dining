@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T14:51-05:00",
+ "generated": "2026-12-17T19:56-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
@@ -13,14 +13,19 @@
      "start": "11:00",
      "end": "14:00",
      "items": [
-      "Breaded Onion Rings",
-      "Baby Boilers",
+      "Beef Slider",
+      "Assorted Mini Danishes",
       "Tempura Chicken",
       "Vegan Chik Nuggets"
      ],
      "all": [
+      "Beef Slider",
+      "Assorted Mini Danishes",
+      "Sugar Cookie",
+      "Carmine's Tres Leches Tiramisu Cake",
+      "Pretzel Bread Sticks",
       "Breaded Onion Rings",
-      "Baby Boilers",
+      "American Cheese",
       "Tempura Chicken",
       "Vegan Chik Nuggets"
      ]
@@ -109,7 +114,6 @@
      "all": [
       "Chili Verde Chicken Empanada",
       "Refried Beans",
-      "Fresh Pico De Gallo",
       "Baja Cream",
       "Mini Roasted Peppers"
      ]
@@ -178,23 +182,15 @@
      "end": "21:00",
      "items": [
       "Spaghetti",
-      "Meatballs with Marinara",
       "Grilled Cheese",
-      "Roasted Red Pepper and Gouda Soup",
-      "Kristina's Sweet Heat Chicken Wings",
+      "Vegetarian Potato Soup",
       "Boneless Chicken Wings"
      ],
      "all": [
       "Spaghetti",
-      "Meatballs with Marinara",
-      "Garlic Cheese Bread",
       "Grilled Cheese",
-      "Roasted Red Pepper and Gouda Soup",
       "Vegetarian Potato Soup",
-      "Kristina's Sweet Heat Chicken Wings",
-      "Boneless Chicken Wings",
-      "Crinkle Cut Fries",
-      "Broccoli Cauliflower Mix"
+      "Boneless Chicken Wings"
      ]
     },
     {
