@@ -122,8 +122,8 @@
    "last": "2026-12-04"
   },
   "Biscuits": {
-   "prev": null,
-   "last": "2026-12-15"
+   "prev": "2026-12-15",
+   "last": "2026-12-19"
   },
   "Black Bean Vegetable Fajitas": {
    "prev": null,
@@ -254,8 +254,8 @@
    "last": "2026-12-15"
   },
   "Cheddar Cauliflower Bisque": {
-   "prev": null,
-   "last": "2026-12-04"
+   "prev": "2026-12-04",
+   "last": "2026-12-19"
   },
   "Cheddar Jalapeno Potato Nugget": {
    "prev": "2026-12-10",
@@ -368,6 +368,10 @@
   "Chickpea Tikka Masala": {
    "prev": null,
    "last": "2026-12-07"
+  },
+  "Chili": {
+   "prev": null,
+   "last": "2026-12-19"
   },
   "Chili Verde Chicken Empanada": {
    "prev": "2026-12-02",
@@ -485,6 +489,10 @@
    "prev": null,
    "last": "2026-12-09"
   },
+  "Crostini": {
+   "prev": null,
+   "last": "2026-12-19"
+  },
   "Crumbled Feta Cheese": {
    "prev": "2026-12-16",
    "last": "2026-12-18"
@@ -514,8 +522,8 @@
    "last": "2026-12-09"
   },
   "Diced Onion": {
-   "prev": "2026-12-15",
-   "last": "2026-12-16"
+   "prev": "2026-12-16",
+   "last": "2026-12-19"
   },
   "Diced Tomatoes": {
    "prev": "2026-12-15",
@@ -766,8 +774,8 @@
    "last": "2026-12-10"
   },
   "Hard Cooked Eggs": {
-   "prev": "2026-12-05",
-   "last": "2026-12-12"
+   "prev": "2026-12-12",
+   "last": "2026-12-19"
   },
   "Harissa Tofu with Sweet Potato": {
    "prev": null,
@@ -1162,8 +1170,8 @@
    "last": "2026-12-06"
   },
   "Potato Gems": {
-   "prev": "2026-12-15",
-   "last": "2026-12-17"
+   "prev": "2026-12-17",
+   "last": "2026-12-19"
   },
   "Powdered Sugar": {
    "prev": "2026-12-05",
@@ -1174,8 +1182,8 @@
    "last": "2026-12-18"
   },
   "Pretzel Breadsticks": {
-   "prev": "2026-12-06",
-   "last": "2026-12-16"
+   "prev": "2026-12-16",
+   "last": "2026-12-19"
   },
   "Pub House Battered Pollock": {
    "prev": "2026-12-16",
@@ -1282,8 +1290,8 @@
    "last": "2026-12-17"
   },
   "Roasted Red Pepper and Gouda Soup": {
-   "prev": "2026-12-02",
-   "last": "2026-12-17"
+   "prev": "2026-12-17",
+   "last": "2026-12-19"
   },
   "Roasted Red Potatoes": {
    "prev": null,
@@ -1346,8 +1354,8 @@
    "last": "2026-12-06"
   },
   "Scrambled Eggs": {
-   "prev": "2026-12-13",
-   "last": "2026-12-15"
+   "prev": "2026-12-15",
+   "last": "2026-12-19"
   },
   "Seasoned Curly Fries": {
    "prev": "2026-12-10",
@@ -1422,16 +1430,16 @@
    "last": "2026-12-14"
   },
   "Smokey Links": {
-   "prev": "2026-12-12",
-   "last": "2026-12-15"
+   "prev": "2026-12-15",
+   "last": "2026-12-19"
   },
   "Sofritas": {
    "prev": null,
    "last": "2026-12-06"
   },
   "Sour Cream": {
-   "prev": "2026-12-03",
-   "last": "2026-12-18"
+   "prev": "2026-12-18",
+   "last": "2026-12-19"
   },
   "Sourdough Hoagie Roll": {
    "prev": null,
@@ -1648,6 +1656,10 @@
   "Vegetable Lasagna": {
    "prev": null,
    "last": "2026-12-13"
+  },
+  "Vegetable Minestrone Soup": {
+   "prev": null,
+   "last": "2026-12-19"
   },
   "Vegetable Tikkis": {
    "prev": null,

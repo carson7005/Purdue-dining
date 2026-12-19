@@ -1,214 +1,11 @@
 {
- "generated": "2026-12-18T19:51-05:00",
+ "generated": "2026-12-19T14:12-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
    "when": "today",
-   "date": "2026-12-18",
-   "title": "Lunch today, Fri Dec 18",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Super Beef Hot Dog",
-      "Sweet Pickle Relish",
-      "Sweet & Smokey Chicken Breast",
-      "Fried Cheese Ravioli"
-     ],
-     "all": [
-      "Super Beef Hot Dog",
-      "Sweet Pickle Relish",
-      "Sour Cream",
-      "Jalapeno Pepper Rings",
-      "Pretzel Bread Sticks",
-      "Waffle Fries",
-      "Sweet & Smokey Chicken Breast",
-      "Fried Cheese Ravioli",
-      "Oven Roasted Herb Potatoes",
-      "Roasted Brussels Sprouts",
-      "Zucchini",
-      "Southwest Roasted Carrots",
-      "Herb Focaccia Bread"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Vegan Pub Fried Fish",
-      "Pub House Battered Pollock",
-      "Beef Gyros",
-      "Greek Potatoes"
-     ],
-     "all": [
-      "Vegan Pub Fried Fish",
-      "Pub House Battered Pollock",
-      "Sidewinders French Fries",
-      "Fried Pickles",
-      "Creamy Coleslaw",
-      "Beef Gyros",
-      "Greek Potatoes",
-      "Sauteed Cabbage",
-      "Pita Folds",
-      "Crumbled Feta Cheese",
-      "Sliced Tomatoes",
-      "Leaf Lettuce"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "closed",
-     "items": []
-    },
-    {
-     "name": "Wiley",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Steak Fajitas",
-      "Rachel's Refried Beans",
-      "Chicken Tenders",
-      "Tandoori Naan"
-     ],
-     "all": [
-      "Steak Fajitas",
-      "Rachel's Refried Beans",
-      "Chicken Tenders",
-      "Tandoori Naan",
-      "Samosa",
-      "Raita",
-      "Mixed Vegetables"
-     ]
-    },
-    {
-     "name": "Windsor",
-     "status": "open",
-     "start": "10:00",
-     "end": "14:00",
-     "items": [
-      "Popcorn Chicken",
-      "Mac & Cheese with Shells"
-     ],
-     "all": [
-      "Popcorn Chicken",
-      "Mac & Cheese with Shells",
-      "Diced Tomatoes",
-      "Parmesan Crisps",
-      "Chopped Green Onions",
-      "Asparagus"
-     ]
-    },
-    {
-     "name": "1bowl",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Purdue Pete Chicken Bowl",
-      "Purdue Pete Vegetarian Chicken Bowl",
-      "Yogurt & Fruit Bowl"
-     ],
-     "all": [
-      "Purdue Pete Chicken Bowl",
-      "Purdue Pete Vegetarian Chicken Bowl",
-      "Yogurt & Fruit Bowl"
-     ]
-    }
-   ]
-  },
-  "dinner-today": {
-   "meal": "dinner",
-   "when": "today",
-   "date": "2026-12-18",
-   "title": "Dinner today, Fri Dec 18",
-   "courts": [
-    {
-     "name": "Earhart",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Super Beef Hot Dog",
-      "Sweet Pickle Relish",
-      "Baby Back Ribs",
-      "Roasted Fingerling Potatoes"
-     ],
-     "all": [
-      "Super Beef Hot Dog",
-      "Sweet Pickle Relish",
-      "Sour Cream",
-      "Jalapeno Peppers",
-      "Crinkle Wedge Fry",
-      "Baby Back Ribs",
-      "Roasted Fingerling Potatoes",
-      "Corn"
-     ]
-    },
-    {
-     "name": "Ford",
-     "status": "open",
-     "start": "17:00",
-     "end": "21:00",
-     "items": [
-      "Pub House Battered Pollock",
-      "Sidewinders French Fries",
-      "Beef Gyros",
-      "Irish Banger Sausage"
-     ],
-     "all": [
-      "Pub House Battered Pollock",
-      "Sidewinders French Fries",
-      "Battered Green Beans",
-      "Creamy Coleslaw",
-      "Beef Gyros",
-      "Irish Banger Sausage",
-      "Whipped Potatoes"
-     ]
-    },
-    {
-     "name": "Hillenbrand",
-     "status": "closed",
-     "items": []
-    },
-    {
-     "name": "Wiley",
-     "status": "closed",
-     "items": []
-    },
-    {
-     "name": "Windsor",
-     "status": "closed",
-     "items": []
-    },
-    {
-     "name": "1bowl",
-     "status": "open",
-     "start": "17:00",
-     "end": "20:00",
-     "items": [
-      "Purdue Pete Chicken Bowl",
-      "Purdue Pete Vegetarian Chicken Bowl",
-      "Yogurt & Fruit Bowl"
-     ],
-     "all": [
-      "Purdue Pete Chicken Bowl",
-      "Purdue Pete Vegetarian Chicken Bowl",
-      "Yogurt & Fruit Bowl"
-     ]
-    }
-   ]
-  },
-  "lunch-tomorrow": {
-   "meal": "lunch",
-   "when": "tomorrow",
    "date": "2026-12-19",
-   "title": "Lunch tomorrow, Sat Dec 19",
+   "title": "Lunch today, Sat Dec 19",
    "courts": [
     {
      "name": "Earhart",
@@ -234,7 +31,6 @@
       "Biscuits",
       "Chili",
       "Cheddar Cauliflower Bisque",
-      "Roasted Red Pepper and Gouda Soup",
       "Vegetable Minestrone Soup",
       "Pretzel Breadsticks",
       "Sour Cream",
@@ -264,11 +60,11 @@
     }
    ]
   },
-  "dinner-tomorrow": {
+  "dinner-today": {
    "meal": "dinner",
-   "when": "tomorrow",
+   "when": "today",
    "date": "2026-12-19",
-   "title": "Dinner tomorrow, Sat Dec 19",
+   "title": "Dinner today, Sat Dec 19",
    "courts": [
     {
      "name": "Earhart",
@@ -301,6 +97,82 @@
       "Diced Onion",
       "Crostini"
      ]
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Wiley",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Windsor",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "1bowl",
+     "status": "closed",
+     "items": []
+    }
+   ]
+  },
+  "lunch-tomorrow": {
+   "meal": "lunch",
+   "when": "tomorrow",
+   "date": "2026-12-20",
+   "title": "Lunch tomorrow, Sun Dec 20",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Ford",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Hillenbrand",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Wiley",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Windsor",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "1bowl",
+     "status": "closed",
+     "items": []
+    }
+   ]
+  },
+  "dinner-tomorrow": {
+   "meal": "dinner",
+   "when": "tomorrow",
+   "date": "2026-12-20",
+   "title": "Dinner tomorrow, Sun Dec 20",
+   "courts": [
+    {
+     "name": "Earhart",
+     "status": "closed",
+     "items": []
+    },
+    {
+     "name": "Ford",
+     "status": "closed",
+     "items": []
     },
     {
      "name": "Hillenbrand",
