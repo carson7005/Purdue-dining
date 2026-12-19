@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T14:12-05:00",
+ "generated": "2026-12-19T18:58-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
@@ -77,24 +77,19 @@
      "start": "17:00",
      "end": "19:00",
      "items": [
+      "Taco Chicken",
       "Scrambled Eggs",
-      "Hard Cooked Eggs",
-      "Chili",
-      "Cheddar Cauliflower Bisque"
+      "Cheddar Cauliflower Bisque",
+      "Vegetable Minestrone Soup"
      ],
      "all": [
+      "Taco Chicken",
       "Scrambled Eggs",
-      "Hard Cooked Eggs",
       "Potato Gems",
-      "Smokey Links",
       "Biscuits",
-      "Chili",
       "Cheddar Cauliflower Bisque",
-      "Roasted Red Pepper and Gouda Soup",
       "Vegetable Minestrone Soup",
       "Pretzel Breadsticks",
-      "Sour Cream",
-      "Diced Onion",
       "Crostini"
      ]
     },
