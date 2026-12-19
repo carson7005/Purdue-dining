@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T14:54-05:00",
+ "generated": "2026-12-18T19:51-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
@@ -144,11 +144,10 @@
       "Sweet Pickle Relish",
       "Sour Cream",
       "Jalapeno Peppers",
-      "Waffle Fries",
+      "Crinkle Wedge Fry",
       "Baby Back Ribs",
       "Roasted Fingerling Potatoes",
-      "Corn",
-      "Vegan Chik Nuggets"
+      "Corn"
      ]
     },
     {
@@ -157,21 +156,19 @@
      "start": "17:00",
      "end": "21:00",
      "items": [
-      "Vegan Pub Fried Fish",
       "Pub House Battered Pollock",
-      "Irish Banger Sausage",
-      "Whipped Potatoes"
+      "Sidewinders French Fries",
+      "Beef Gyros",
+      "Irish Banger Sausage"
      ],
      "all": [
-      "Vegan Pub Fried Fish",
       "Pub House Battered Pollock",
       "Sidewinders French Fries",
       "Battered Green Beans",
       "Creamy Coleslaw",
+      "Beef Gyros",
       "Irish Banger Sausage",
-      "Whipped Potatoes",
-      "Sauteed Cabbage",
-      "Marble Rye Bread"
+      "Whipped Potatoes"
      ]
     },
     {
