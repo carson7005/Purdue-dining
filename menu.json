@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-19T18:58-05:00",
+ "generated": "2026-12-20T14:25-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
    "when": "today",
-   "date": "2026-12-19",
-   "title": "Lunch today, Sat Dec 19",
+   "date": "2026-12-20",
+   "title": "Lunch today, Sun Dec 20",
    "courts": [
     {
      "name": "Earhart",
@@ -14,29 +14,8 @@
     },
     {
      "name": "Ford",
-     "status": "open",
-     "start": "11:00",
-     "end": "14:00",
-     "items": [
-      "Scrambled Eggs",
-      "Hard Cooked Eggs",
-      "Chili",
-      "Cheddar Cauliflower Bisque"
-     ],
-     "all": [
-      "Scrambled Eggs",
-      "Hard Cooked Eggs",
-      "Potato Gems",
-      "Smokey Links",
-      "Biscuits",
-      "Chili",
-      "Cheddar Cauliflower Bisque",
-      "Vegetable Minestrone Soup",
-      "Pretzel Breadsticks",
-      "Sour Cream",
-      "Diced Onion",
-      "Crostini"
-     ]
+     "status": "closed",
+     "items": []
     },
     {
      "name": "Hillenbrand",
@@ -63,8 +42,8 @@
   "dinner-today": {
    "meal": "dinner",
    "when": "today",
-   "date": "2026-12-19",
-   "title": "Dinner today, Sat Dec 19",
+   "date": "2026-12-20",
+   "title": "Dinner today, Sun Dec 20",
    "courts": [
     {
      "name": "Earhart",
@@ -73,25 +52,8 @@
     },
     {
      "name": "Ford",
-     "status": "open",
-     "start": "17:00",
-     "end": "19:00",
-     "items": [
-      "Taco Chicken",
-      "Scrambled Eggs",
-      "Cheddar Cauliflower Bisque",
-      "Vegetable Minestrone Soup"
-     ],
-     "all": [
-      "Taco Chicken",
-      "Scrambled Eggs",
-      "Potato Gems",
-      "Biscuits",
-      "Cheddar Cauliflower Bisque",
-      "Vegetable Minestrone Soup",
-      "Pretzel Breadsticks",
-      "Crostini"
-     ]
+     "status": "closed",
+     "items": []
     },
     {
      "name": "Hillenbrand",
@@ -118,8 +80,8 @@
   "lunch-tomorrow": {
    "meal": "lunch",
    "when": "tomorrow",
-   "date": "2026-12-20",
-   "title": "Lunch tomorrow, Sun Dec 20",
+   "date": "2026-12-21",
+   "title": "Lunch tomorrow, Mon Dec 21",
    "courts": [
     {
      "name": "Earhart",
@@ -156,8 +118,8 @@
   "dinner-tomorrow": {
    "meal": "dinner",
    "when": "tomorrow",
-   "date": "2026-12-20",
-   "title": "Dinner tomorrow, Sun Dec 20",
+   "date": "2026-12-21",
+   "title": "Dinner tomorrow, Mon Dec 21",
    "courts": [
     {
      "name": "Earhart",
