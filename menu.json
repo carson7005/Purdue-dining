@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-27T20:33-05:00",
+ "generated": "2026-12-28T19:15-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
    "when": "today",
-   "date": "2026-12-27",
-   "title": "Lunch today, Sun Dec 27",
+   "date": "2026-12-28",
+   "title": "Lunch today, Mon Dec 28",
    "courts": [
     {
      "name": "Earhart",
@@ -42,8 +42,8 @@
   "dinner-today": {
    "meal": "dinner",
    "when": "today",
-   "date": "2026-12-27",
-   "title": "Dinner today, Sun Dec 27",
+   "date": "2026-12-28",
+   "title": "Dinner today, Mon Dec 28",
    "courts": [
     {
      "name": "Earhart",
@@ -80,8 +80,8 @@
   "lunch-tomorrow": {
    "meal": "lunch",
    "when": "tomorrow",
-   "date": "2026-12-28",
-   "title": "Lunch tomorrow, Mon Dec 28",
+   "date": "2026-12-29",
+   "title": "Lunch tomorrow, Tue Dec 29",
    "courts": [
     {
      "name": "Earhart",
@@ -118,8 +118,8 @@
   "dinner-tomorrow": {
    "meal": "dinner",
    "when": "tomorrow",
-   "date": "2026-12-28",
-   "title": "Dinner tomorrow, Mon Dec 28",
+   "date": "2026-12-29",
+   "title": "Dinner tomorrow, Tue Dec 29",
    "courts": [
     {
      "name": "Earhart",
