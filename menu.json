@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T21:03-05:00",
+ "generated": "2027-01-01T16:45-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
    "when": "today",
-   "date": "2026-12-31",
-   "title": "Lunch today, Thu Dec 31",
+   "date": "2027-01-01",
+   "title": "Lunch today, Fri Jan 1",
    "courts": [
     {
      "name": "Earhart",
@@ -42,8 +42,8 @@
   "dinner-today": {
    "meal": "dinner",
    "when": "today",
-   "date": "2026-12-31",
-   "title": "Dinner today, Thu Dec 31",
+   "date": "2027-01-01",
+   "title": "Dinner today, Fri Jan 1",
    "courts": [
     {
      "name": "Earhart",
@@ -80,8 +80,8 @@
   "lunch-tomorrow": {
    "meal": "lunch",
    "when": "tomorrow",
-   "date": "2027-01-01",
-   "title": "Lunch tomorrow, Fri Jan 1",
+   "date": "2027-01-02",
+   "title": "Lunch tomorrow, Sat Jan 2",
    "courts": [
     {
      "name": "Earhart",
@@ -95,7 +95,7 @@
     },
     {
      "name": "Hillenbrand",
-     "status": "closed",
+     "status": "unknown",
      "items": []
     },
     {
@@ -118,8 +118,8 @@
   "dinner-tomorrow": {
    "meal": "dinner",
    "when": "tomorrow",
-   "date": "2027-01-01",
-   "title": "Dinner tomorrow, Fri Jan 1",
+   "date": "2027-01-02",
+   "title": "Dinner tomorrow, Sat Jan 2",
    "courts": [
     {
      "name": "Earhart",
@@ -133,7 +133,7 @@
     },
     {
      "name": "Hillenbrand",
-     "status": "closed",
+     "status": "unknown",
      "items": []
     },
     {
