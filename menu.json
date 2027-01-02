@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T16:45-05:00",
+ "generated": "2027-01-01T21:09-05:00",
  "meals": {
   "lunch-today": {
    "meal": "lunch",
@@ -95,7 +95,7 @@
     },
     {
      "name": "Hillenbrand",
-     "status": "unknown",
+     "status": "closed",
      "items": []
     },
     {
@@ -133,7 +133,7 @@
     },
     {
      "name": "Hillenbrand",
-     "status": "unknown",
+     "status": "closed",
      "items": []
     },
     {
